@@ -1,0 +1,199 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isAdmin() {
+      return isSignedIn()
+        && exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+        && get(/databases/$(database)/documents/admins/$(request.auth.uid)).data.role in ['OWNER', 'ADMIN'];
+    }
+
+    function isPlatformOwner() {
+      return isSignedIn()
+        && exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+        && get(/databases/$(database)/documents/admins/$(request.auth.uid)).data.role == 'OWNER';
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidUserProfile(data, userId) {
+      return data.keys().hasAll(['uid', 'email', 'displayName', 'targetTrack', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'email', 'displayName', 'targetTrack', 'createdAt', 'updatedAt'])
+        && data.uid is string && data.uid == userId && isValidId(data.uid)
+        && data.email is string && data.email.size() >= 3 && data.email.size() <= 200
+        && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 120
+        && data.targetTrack is string && data.targetTrack.size() >= 1 && data.targetTrack.size() <= 120
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidAttempt(data, userId, attemptId) {
+      return data.keys().hasAll([
+          'id', 'uid', 'title', 'kind', 'mode', 'completedAt', 'elapsedSeconds',
+          'score', 'maxScore', 'percentage', 'correct', 'wrong', 'blank', 'createdAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'uid', 'title', 'kind', 'mode', 'completedAt', 'elapsedSeconds',
+          'score', 'maxScore', 'percentage', 'correct', 'wrong', 'blank', 'createdAt',
+          'ticketNumber', 'facultyId', 'sertifikatModuleId', 'byCategory', 'wrongQuestionIds'
+        ])
+        && data.id is string && data.id == attemptId && isValidId(data.id)
+        && data.uid is string && data.uid == userId && isValidId(data.uid)
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 200
+        && data.kind in ['ticket', 'quick', 'category', 'mistakes', 'weapon-ticket', 'dtm', 'sertifikat', 'daily']
+        && data.mode in ['instant', 'exam']
+        && data.completedAt is number && data.completedAt > 0
+        && data.elapsedSeconds is number && data.elapsedSeconds >= 0 && data.elapsedSeconds <= 86400
+        && data.score is number && data.score >= 0
+        && data.maxScore is number && data.maxScore > 0
+        && data.percentage is number && data.percentage >= 0 && data.percentage <= 100
+        && data.correct is number && data.correct >= 0
+        && data.wrong is number && data.wrong >= 0
+        && data.blank is number && data.blank >= 0
+        && data.createdAt is timestamp
+        && (!('ticketNumber' in data) || (data.ticketNumber is number && data.ticketNumber >= 1 && data.ticketNumber <= 100))
+        && (!('facultyId' in data) || (data.facultyId is string && data.facultyId.size() <= 80))
+        && (!('sertifikatModuleId' in data) || (data.sertifikatModuleId is string && data.sertifikatModuleId.size() <= 80))
+        && (!('byCategory' in data) || (data.byCategory is map && data.byCategory.size() <= 10))
+        && (!('wrongQuestionIds' in data) || (
+          data.wrongQuestionIds is list
+          && data.wrongQuestionIds.size() <= 150
+          && (data.wrongQuestionIds.size() == 0 || data.wrongQuestionIds[0] is string)
+        ));
+    }
+
+    function isValidScheduledClass(data, classId) {
+      return data.keys().hasAll([
+          'id', 'title', 'subject', 'dateKey', 'startTime', 'durationMinutes',
+          'targetView', 'published', 'createdBy', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'title', 'subject', 'dateKey', 'startTime', 'durationMinutes',
+          'description', 'targetView', 'published', 'createdBy', 'createdAt', 'updatedAt'
+        ])
+        && data.id is string && data.id == classId && isValidId(data.id)
+        && data.title is string && data.title.size() >= 3 && data.title.size() <= 140
+        && data.subject is string && data.subject.size() >= 2 && data.subject.size() <= 90
+        && data.dateKey is string && data.dateKey.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$')
+        && data.startTime is string && data.startTime.matches('^([01][0-9]|2[0-3]):[0-5][0-9]$')
+        && data.durationMinutes is number && data.durationMinutes >= 10 && data.durationMinutes <= 360
+        && (!('description' in data) || (data.description is string && data.description.size() <= 400))
+        && data.targetView in ['home', 'dtm', 'sertifikat', 'tickets', 'qurollar', 'academy-docs', 'catalog', 'platform']
+        && data.published is bool
+        && data.createdBy is string && data.createdBy.size() >= 1 && data.createdBy.size() <= 128
+        && data.createdAt is number && data.createdAt > 0
+        && data.updatedAt is number && data.updatedAt >= data.createdAt;
+    }
+
+    // Minimal startup connectivity check document
+    match /test/connection {
+      allow get: if true;
+    }
+
+    match /users/{userId} {
+      allow get: if isValidId(userId) && (isOwner(userId) || isAdmin());
+      allow list: if isAdmin();
+      allow create: if isValidId(userId)
+        && isOwner(userId)
+        && isValidUserProfile(incoming(), userId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(userId)
+        && isOwner(userId)
+        && isValidUserProfile(incoming(), userId)
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'targetTrack', 'email', 'updatedAt']);
+
+      match /attempts/{attemptId} {
+        allow get: if isValidId(userId) && isValidId(attemptId) && (isOwner(userId) || isAdmin());
+        allow list: if (isOwner(userId) && resource.data.uid == request.auth.uid) || isAdmin();
+        allow create: if isValidId(userId)
+          && isValidId(attemptId)
+          && isOwner(userId)
+          && exists(/databases/$(database)/documents/users/$(userId))
+          && isValidAttempt(incoming(), userId, attemptId)
+          && incoming().createdAt == request.time;
+        allow delete: if isValidId(userId) && isValidId(attemptId) && isOwner(userId);
+      }
+    }
+
+    match /admins/{userId} {
+      allow get: if isValidId(userId) && (isOwner(userId) || isAdmin());
+      allow list: if isAdmin();
+      allow create, update: if isValidId(userId)
+        && isPlatformOwner()
+        && incoming().keys().hasAll(['uid', 'role', 'updatedAt'])
+        && incoming().keys().hasOnly(['uid', 'role', 'updatedAt'])
+        && incoming().uid == userId
+        && incoming().role == 'ADMIN'
+        && incoming().updatedAt == request.time;
+      allow delete: if isValidId(userId)
+        && isPlatformOwner()
+        && existing().role != 'OWNER';
+    }
+
+    match /platformConfig/{configId} {
+      allow get: if isValidId(configId) && (configId == 'published' || isAdmin());
+      allow list: if isAdmin();
+      allow create, update: if isValidId(configId)
+        && isAdmin()
+        && incoming().keys().hasAll(['id', 'version', 'updatedBy', 'updatedAt'])
+        && incoming().keys().hasOnly(['id', 'version', 'updatedBy', 'updatedAt'])
+        && incoming().id == configId
+        && incoming().version is number
+        && incoming().updatedBy is string
+        && incoming().updatedAt == request.time;
+    }
+
+    match /auditLogs/{logId} {
+      allow get, list: if isValidId(logId) && isAdmin();
+      allow create: if isValidId(logId)
+        && isAdmin()
+        && incoming().keys().hasAll(['id', 'actorUid', 'action', 'createdAt'])
+        && incoming().keys().hasOnly(['id', 'actorUid', 'action', 'createdAt'])
+        && incoming().id == logId
+        && incoming().actorUid == request.auth.uid
+        && incoming().action is string && incoming().action.size() <= 120
+        && incoming().createdAt == request.time;
+    }
+
+    match /scheduledClasses/{classId} {
+      allow get: if isValidId(classId) && (existing().published == true || isAdmin());
+      allow list: if resource.data.published == true;
+      allow create: if isValidId(classId)
+        && isAdmin()
+        && isValidScheduledClass(incoming(), classId);
+      allow update: if isValidId(classId)
+        && isAdmin()
+        && isValidScheduledClass(incoming(), classId)
+        && incoming().id == existing().id
+        && incoming().createdAt == existing().createdAt
+        && incoming().createdBy == existing().createdBy;
+      allow delete: if isValidId(classId) && isAdmin();
+    }
+  }
+}

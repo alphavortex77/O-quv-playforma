@@ -1,0 +1,1221 @@
+{
+  "version": 1,
+  "ownerClaimed": true,
+  "users": [
+    {
+      "id": "owner-alpha",
+      "username": "alpha",
+      "firstName": "Alpha",
+      "lastName": "Boshqaruvchi",
+      "fullName": "Alpha",
+      "nickname": "Alpha",
+      "email": "alphavortexgg@gmail.com",
+      "bio": "O‘quv platformasi interaktiv ta’lim ekotizimi boshqaruvchisi.",
+      "passwordHash": "0ec6e60fc5e688d41ccb71152a8e3a94:9f3a5bf4725e6e054ea4183bfcba79a3dafad81ff702c42de62027a611ef1dd5e4f0d1ef5423f22a9af156fb9eff1bca1351c715dd829067102a953fbeaa3da9",
+      "role": "OWNER",
+      "status": "active",
+      "permissions": {
+        "manage_design": true,
+        "manage_backgrounds": true,
+        "manage_media": true,
+        "manage_content": true,
+        "manage_sections": true,
+        "manage_navigation": true,
+        "manage_users": true,
+        "manage_admins": true,
+        "manage_permissions": true,
+        "manage_subjects": true,
+        "manage_questions": true,
+        "view_analytics": true,
+        "manage_security": true
+      },
+      "targetTrack": "Akademik Modullar",
+      "avatarUrl": "/src/assets/images/profil_cabinet_hero_1795416140253.jpg",
+      "avatarCrop": {
+        "zoom": 1,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "bannerUrl": "/src/assets/images/airly_campus_atrium_bg_1795686044334.jpg",
+      "preferredTheme": "light",
+      "preferredAccent": "cyan",
+      "privacy": {
+        "showOnLeaderboard": true,
+        "showTargetTrack": true,
+        "showStreakBadge": true
+      },
+      "registeredAt": 1795424476843,
+      "lastLoginAt": 1796016353142,
+      "attemptsCount": 0,
+      "averagePct": 0,
+      "bestPct": 0
+    }
+  ],
+  "config": {
+    "published": {
+      "version": 1,
+      "updatedAt": 1795424439317,
+      "updatedBy": "system",
+      "note": "Boshlang‘ich standart konfiguratsiya",
+      "design": {
+        "preset": "cyber-blue",
+        "primaryRgb": "#2563eb",
+        "secondaryRgb": "#4f46e5",
+        "accentGold": "#0284c7",
+        "glowIntensity": 90,
+        "cardRadiusPx": 24,
+        "elevationStrength": 95,
+        "fontScalePct": 100,
+        "spacingScalePct": 100,
+        "enableTilt3D": true,
+        "siteStyle": "airy"
+      },
+      "background": {
+        "mode": "slideshow",
+        "activeImageId": "airly-campus-atrium",
+        "slideshowIds": [
+          "airly-campus-atrium",
+          "airly-science-studio",
+          "airly-midnight-study",
+          "campus-platform-bg",
+          "campus-dtm-bg",
+          "campus-cert-bg"
+        ],
+        "intervalSeconds": 45,
+        "transition": "crossfade",
+        "orderMode": "sequential",
+        "appearance": {
+          "brightness": 100,
+          "contrast": 103,
+          "saturation": 98,
+          "blur": 0,
+          "darkOverlay": 24,
+          "gradientOverlay": 26,
+          "opacity": 100,
+          "scale": 102,
+          "focalX": 50,
+          "focalY": 48,
+          "gradientFrom": "#f6f9ff",
+          "gradientVia": "#eef4fc",
+          "gradientTo": "#f8faff",
+          "solidColor": "#f6f9ff"
+        },
+        "schedule": {
+          "enabled": false,
+          "dayStartHour": 7,
+          "nightStartHour": 19,
+          "dayAppearanceOpacity": 88,
+          "nightAppearanceOpacity": 100
+        },
+        "sectionOverrides": {}
+      },
+      "heroes": {
+        "platform": {
+          "id": "platform",
+          "badge": "O‘quv platformasi · Airly Ta’lim Ekotizimi",
+          "title": "Tizimli bilim, audio darsliklar va yuksak imtihon natijasi.",
+          "description": "DTM Trening (12 fakultet), Milliy Sertifikat (25 fan va til), Akademik Modullar, PDF Audio Kitoblar studiyasi hamda shaxsiy samaradorlik analitikasi yagona Airly o‘quv platformada.",
+          "primaryCtaLabel": "O‘qishni boshlash",
+          "imageUrl": "/src/assets/images/airly_platform_sunlit_hero_1795853631725.jpg",
+          "imageAlt": "O‘quv platformasi zamonaviy kampus atriumi va tayyorgarlik stoli",
+          "imageTitle": "O‘quv platformasi · Ekotizim",
+          "imageSubtitle": "Nazariy konspektlar, Audio Kitoblar va imtihon tahlili",
+          "focalX": 50,
+          "focalY": 42,
+          "imageScale": 100,
+          "overlayOpacity": 36,
+          "visible": true
+        },
+        "dashboard": {
+          "id": "dashboard",
+          "badge": "O‘quv platformasi · Analitika va Reyting",
+          "title": "Samaradorlik va O‘zlashtirish Tahlili",
+          "description": "Recharts grafiklari, fanlararo muvozanat radari, xronologik o‘sish dinamikasi va real faollik reytingi asosida o‘z tayyorgarligingizni aniq boshqaring.",
+          "primaryCtaLabel": "Yo‘nalishlarga o‘tish",
+          "imageUrl": "/src/assets/images/airly_card_analitika_1795687253549.jpg",
+          "imageAlt": "Talaba STEM laboratoriya va tahlil studiyasida",
+          "imageTitle": "O‘zlashtirish Analitikasi",
+          "imageSubtitle": "Fanlar kesimidagi aniqlik, vaqt dinamikasi va reyting",
+          "focalX": 50,
+          "focalY": 48,
+          "imageScale": 100,
+          "overlayOpacity": 36,
+          "visible": true
+        },
+        "home": {
+          "id": "home",
+          "badge": "Akademik Modullar · 25 Bilet · 6 Dars Moduli",
+          "title": "Akademik Modullar O‘quv va Imtihon Markazi",
+          "description": "Huquq va davlat, tarix va ma’naviyat, mantiqiy tahlil, matematika va fizika bo‘yicha bosqichli darslar, 10 ta 110 ballik kompleks bilet hamda 15 ta Fan va Texnologiya bileti.",
+          "primaryCtaLabel": "1-biletni boshlash",
+          "imageUrl": "/src/assets/images/airly_card_modullar_1795687251536.jpg",
+          "imageAlt": "Akademik modullar qo‘llanmasi va ochiq darsliklar",
+          "imageTitle": "Akademik Nazariya va Tahlil",
+          "imageSubtitle": "Har bir mavzu bo‘yicha konspekt, mini-test va tahlil",
+          "focalX": 50,
+          "focalY": 46,
+          "imageScale": 102,
+          "overlayOpacity": 36,
+          "visible": true
+        },
+        "dtm": {
+          "id": "dtm",
+          "badge": "OTM Kirish Imtihoni · 189.0 ball",
+          "title": "DTM Trening — 12 ta Fakultet va Interaktiv Laboratoriya",
+          "description": "Matematika+Fizika, Biologiya+Kimyo, Tarix+Huquq kabi 12 ta yo‘nalish, 6 000 ta savol, kinematika parabolasi va Om qonuni laboratoriya simulyatori.",
+          "primaryCtaLabel": "90 talik DTM imtihonni boshlash",
+          "imageUrl": "/src/assets/images/airly_card_dtm_1795687252042.jpg",
+          "imageAlt": "STEM va DTM laboratoriya mashg‘uloti darsliklari",
+          "imageTitle": "DTM 2026 · STEM Studiyasi",
+          "imageSubtitle": "12 ta yo‘nalish · 500 tadan mavzulashtirilgan savol",
+          "focalX": 50,
+          "focalY": 46,
+          "imageScale": 100,
+          "overlayOpacity": 36,
+          "visible": true
+        },
+        "sertifikat": {
+          "id": "sertifikat",
+          "badge": "Sertifikatlash Markazi · 25 Yo‘nalish",
+          "title": "Milliy Sertifikat — 12 500 ta Mavzulashtirilgan Savol",
+          "description": "20 ta fan va 5 ta chet tili bo‘yicha nazariy qo‘llanmalar va 500 tadan maxsus savollar fondi. Har bir blokda 100 talik sertifikat sinovi.",
+          "primaryCtaLabel": "Tasodifiy 100 talik test",
+          "imageUrl": "/src/assets/images/airly_card_sertifikat_1795687252143.jpg",
+          "imageAlt": "Rasmiy Milliy Sertifikat medali va imtihon materiallari",
+          "imageTitle": "Milliy Sertifikat · A+ Standart",
+          "imageSubtitle": "20 ta fan va 5 ta til × 500 tadan savol bazasi",
+          "focalX": 50,
+          "focalY": 46,
+          "imageScale": 100,
+          "overlayOpacity": 36,
+          "visible": true
+        },
+        "audiobooks": {
+          "id": "audiobooks",
+          "badge": "Audio Kitoblar Studiyasi · PDF -> Tabiiy Inson Ovozi",
+          "title": "PDF Kitoblarni Tabiiy Audio Kitobga Aylantiring",
+          "description": "Istalgan PDF darslik yoki konspektni yuklang: sun’iy intellekt imlo, OCR va satr uzilish xatolarini tuzatadi va boblarni jonli inson ovozida o‘qib beradi.",
+          "primaryCtaLabel": "PDF yuklash",
+          "imageUrl": "/src/assets/images/airly_audiobook_studio_1795853630869.jpg",
+          "imageAlt": "Minimalist studiyada quloqchin va ochiq kitob",
+          "imageTitle": "Jonli Ovozli Audio Kitoblar",
+          "imageSubtitle": "AI matn tahriri · Tabiiy talaffuz · Boblar pleeri",
+          "focalX": 50,
+          "focalY": 50,
+          "imageScale": 100,
+          "overlayOpacity": 34,
+          "visible": true
+        },
+        "profile": {
+          "id": "profile",
+          "badge": "Shaxsiy Kabinet va Yutuqlar",
+          "title": "Mening Profilim va O‘zlashtirish Studiyasi",
+          "description": "Avatar va banneringizni sozlang, har bir fan bo‘yicha radial o‘zlashtirish ko‘rsatkichlarini kuzating, hisob xavfsizligini boshqaring va natijalarni HTML shaklda saqlang.",
+          "primaryCtaLabel": "Profilni tahrirlash",
+          "imageUrl": "/src/assets/images/airly_card_kutubxona_1795687253510.jpg",
+          "imageAlt": "Talaba shaxsiy kabineti va yutuqlar kutubxonasi",
+          "imageTitle": "Shaxsiy O‘zlashtirish Kabineti",
+          "imageSubtitle": "Radial progress, XP daraja va xavfsizlik boshqaruvi",
+          "focalX": 50,
+          "focalY": 48,
+          "imageScale": 100,
+          "overlayOpacity": 36,
+          "visible": true
+        },
+        "tickets": {
+          "id": "tickets",
+          "badge": "100 Savol · 110 Ball · 90 Daqiqa",
+          "title": "Kompleks Imtihon Biletlari (1–10)",
+          "description": "Har bir biletda huquq va davlat, tarix va ma’naviyat, mantiq, matematika va fizika fanlari jamlangan. O‘quv yoki imtihon rejimini tanlang.",
+          "primaryCtaLabel": "1-biletni boshlash",
+          "imageUrl": "/src/assets/images/airly_card_modullar_1795687251536.jpg",
+          "imageAlt": "Akademik modullar kompleks imtihon biletlari",
+          "imageTitle": "10 ta Kompleks Bilet",
+          "imageSubtitle": "O‘quv rejimi va 90 daqiqalik rasmiy nazorat",
+          "focalX": 50,
+          "focalY": 46,
+          "imageScale": 102,
+          "overlayOpacity": 36,
+          "visible": true
+        },
+        "qurollar": {
+          "id": "qurollar",
+          "badge": "Fan va Texnologiya · 15 Bilet",
+          "title": "Fan va Texnologiya Modullari (1 800 Savol)",
+          "description": "60 ta fundamental fan va texnologiya modulining (fizika, matematika, informatika, kimyo, biologiya, iqtisodiyot) rasmiy o‘quv pasporti, qiyosiy tahlili va 15 ta bilet.",
+          "primaryCtaLabel": "Tanlangan biletni boshlash",
+          "imageUrl": "/src/assets/images/airly_stem_engineering_hero_1795853631326.jpg",
+          "imageAlt": "Yorug‘ laboratoriyada optik prizma, ossillograf va fizika darsligi",
+          "imageTitle": "15 Bilet · 60 STEM Moduli",
+          "imageSubtitle": "Fizika, AI, algoritmlar va 120 savollik sinov",
+          "focalX": 50,
+          "focalY": 48,
+          "imageScale": 102,
+          "overlayOpacity": 36,
+          "visible": true
+        },
+        "catalog": {
+          "id": "catalog",
+          "badge": "Bilimlar Xazinasi · To‘liq Katalog",
+          "title": "2 500 ta Tahliliy Savol Bazasi",
+          "description": "700 ta akademik fanlar va 1 800 ta Fan va Texnologiya savollari bo‘yicha tezkor qidiruv hamda har bir variant uchun professor izohi.",
+          "primaryCtaLabel": "Akademik Modullarga qaytish",
+          "imageUrl": "/src/assets/images/airly_card_kutubxona_1795687253510.jpg",
+          "imageAlt": "Savollar katalogi va akademik kutubxona",
+          "imageTitle": "Mantiqiy Tuzoq va Izohlar",
+          "imageSubtitle": "Har bir savol uchun 4 variantli batafsil tahlil",
+          "focalX": 50,
+          "focalY": 46,
+          "imageScale": 102,
+          "overlayOpacity": 36,
+          "visible": true
+        },
+        "academy-docs": {
+          "id": "academy-docs",
+          "badge": "Huquq, Konspektlar va 60 STEM Moduli",
+          "title": "Huquq, Nazariya va O‘quv Konspektlari",
+          "description": "Konstitutsiya va Ta’lim to‘g‘risidagi qonun, axborot xavfsizligi, Markaziy Osiyo allomalari merosi va 60 ta STEM moduli pasporti interaktiv mini-testlar bilan.",
+          "primaryCtaLabel": "Modullarga qaytish",
+          "imageUrl": "/src/assets/images/airly_card_modullar_1795687251536.jpg",
+          "imageAlt": "Konstitutsiya, ta’lim qonunlari va STEM konspektlari",
+          "imageTitle": "Interaktiv O‘quv Studiyasi",
+          "imageSubtitle": "Konspekt, modda, mini-test va o‘zlashtirish nazorati",
+          "focalX": 50,
+          "focalY": 46,
+          "imageScale": 102,
+          "overlayOpacity": 36,
+          "visible": true
+        }
+      },
+      "navigation": [
+        {
+          "id": "platform",
+          "label": "Asosiy",
+          "mobileLabel": "Asosiy",
+          "visible": true,
+          "order": 1
+        },
+        {
+          "id": "dashboard",
+          "label": "Samaradorlik",
+          "mobileLabel": "Tahlil",
+          "visible": true,
+          "order": 2
+        },
+        {
+          "id": "home",
+          "label": "Akademik Modullar",
+          "mobileLabel": "Modullar",
+          "visible": true,
+          "order": 3
+        },
+        {
+          "id": "dtm",
+          "label": "DTM Trening",
+          "mobileLabel": "DTM",
+          "visible": true,
+          "order": 4
+        },
+        {
+          "id": "sertifikat",
+          "label": "Milliy Sertifikat",
+          "mobileLabel": "Sertifikat",
+          "visible": true,
+          "order": 5
+        },
+        {
+          "id": "audiobooks",
+          "label": "Audio Kitoblar",
+          "mobileLabel": "Audio",
+          "visible": true,
+          "order": 6
+        }
+      ],
+      "pages": [
+        {
+          "id": "platform",
+          "title": "Asosiy sahifa",
+          "subtitle": "O‘quv yo‘li va kunlik vazifa",
+          "enabled": true,
+          "order": 1
+        },
+        {
+          "id": "dashboard",
+          "title": "Samaradorlik",
+          "subtitle": "Recharts analitika va reyting",
+          "enabled": true,
+          "order": 2
+        },
+        {
+          "id": "home",
+          "title": "Akademik Modullar",
+          "subtitle": "700 asosiy + 1800 STEM fan",
+          "enabled": true,
+          "order": 3
+        },
+        {
+          "id": "dtm",
+          "title": "DTM Trening",
+          "subtitle": "12 OTM fakulteti × 500 savol",
+          "enabled": true,
+          "order": 4
+        },
+        {
+          "id": "sertifikat",
+          "title": "Milliy Sertifikat",
+          "subtitle": "25 fan va til × 500 savol",
+          "enabled": true,
+          "order": 5
+        },
+        {
+          "id": "audiobooks",
+          "title": "Audio Kitoblar",
+          "subtitle": "PDF tahriri va jonli inson ovozi",
+          "enabled": true,
+          "order": 6
+        },
+        {
+          "id": "profile",
+          "title": "Mening Profilim",
+          "subtitle": "Shaxsiy kabinet va radial tahlil",
+          "enabled": true,
+          "order": 7
+        }
+      ],
+      "features": {
+        "academyEnabled": true,
+        "dtmEnabled": true,
+        "sertifikatEnabled": true,
+        "dashboardEnabled": true,
+        "dailyMissionEnabled": true,
+        "leaderboardEnabled": true,
+        "achievementsEnabled": true,
+        "announcementsEnabled": false,
+        "htmlExportEnabled": true,
+        "threeSceneEnabled": true
+      },
+      "content": {
+        "siteBrandTitle": "O‘quv platformasi",
+        "siteBrandSubtitle": "Raqamli Ta’lim Ekotizimi · Airly Studio",
+        "announcementBanner": "O‘quv platformasi: DTM Trening, Milliy Sertifikat, Akademik Modullar va Audio Kitoblar studiyasi faol!",
+        "footerSummary": "O‘quv platformasi · DTM Trening, Milliy Sertifikat, Akademik Modullar & Audio Kitoblar",
+        "footerCreator": "created by xurramov",
+        "academyDescription": "Huquq va Konstitutsiya, tarixiy meros konspektlari, 10 ta kompleks imtihon bileti va 15 ta Fan va Texnologiya bileti.",
+        "dtmDescription": "Matematika+Fizika, Biologiya+Kimyo, Tarix+Huquq kabi 12 ta yo‘nalish va 189.0 ballik 90 talik imtihon.",
+        "sertifikatDescription": "20 ta fan va 5 ta tilning har birida 500 tadan mavzulashtirilgan test — har kirganda 100 talik test bloki.",
+        "dailyMissionHeading": "Kunlik Vazifa (Daily Mission · 5 ta savol)"
+      }
+    },
+    "draft": {
+      "version": 1,
+      "updatedAt": 1796117136834,
+      "updatedBy": "alpha",
+      "note": "Boshlang‘ich standart konfiguratsiya",
+      "design": {
+        "preset": "cyber-blue",
+        "primaryRgb": "#2563eb",
+        "secondaryRgb": "#4f46e5",
+        "accentGold": "#0284c7",
+        "glowIntensity": 90,
+        "cardRadiusPx": 24,
+        "elevationStrength": 95,
+        "fontScalePct": 100,
+        "spacingScalePct": 100,
+        "enableTilt3D": true,
+        "siteStyle": "airy"
+      },
+      "background": {
+        "mode": "slideshow",
+        "activeImageId": "airly-campus-atrium",
+        "slideshowIds": [
+          "airly-campus-atrium",
+          "airly-science-studio",
+          "airly-midnight-study",
+          "campus-platform-bg",
+          "campus-dtm-bg",
+          "campus-cert-bg"
+        ],
+        "intervalSeconds": 45,
+        "transition": "crossfade",
+        "orderMode": "sequential",
+        "appearance": {
+          "brightness": 100,
+          "contrast": 103,
+          "saturation": 98,
+          "blur": 0,
+          "darkOverlay": 24,
+          "gradientOverlay": 26,
+          "opacity": 100,
+          "scale": 102,
+          "focalX": 50,
+          "focalY": 48,
+          "gradientFrom": "#f6f9ff",
+          "gradientVia": "#eef4fc",
+          "gradientTo": "#f8faff",
+          "solidColor": "#f6f9ff"
+        },
+        "schedule": {
+          "enabled": false,
+          "dayStartHour": 7,
+          "nightStartHour": 19,
+          "dayAppearanceOpacity": 88,
+          "nightAppearanceOpacity": 100
+        },
+        "sectionOverrides": {}
+      },
+      "heroes": {
+        "platform": {
+          "id": "platform",
+          "badge": "O‘quv platformasi · Airly Ta’lim Ekotizimi",
+          "title": "Tizimli bilim, audio darsliklar va yuksak imtihon natijasi.",
+          "description": "DTM Trening (12 fakultet), Milliy Sertifikat (25 fan va til), Akademik Modullar, PDF Audio Kitoblar studiyasi hamda shaxsiy samaradorlik analitikasi yagona Airly o‘quv platformada.",
+          "primaryCtaLabel": "O‘qishni boshlash",
+          "imageUrl": "/src/assets/images/airly_platform_sunlit_hero_1795853631725.jpg",
+          "imageAlt": "O‘quv platformasi zamonaviy kampus atriumi va tayyorgarlik stoli",
+          "imageTitle": "O‘quv platformasi · Ekotizim",
+          "imageSubtitle": "Nazariy konspektlar, Audio Kitoblar va imtihon tahlili",
+          "focalX": 50,
+          "focalY": 42,
+          "imageScale": 100,
+          "overlayOpacity": 36,
+          "visible": true
+        },
+        "dashboard": {
+          "id": "dashboard",
+          "badge": "O‘quv platformasi · Analitika va Reyting",
+          "title": "Samaradorlik va O‘zlashtirish Tahlili",
+          "description": "Recharts grafiklari, fanlararo muvozanat radari, xronologik o‘sish dinamikasi va real faollik reytingi asosida o‘z tayyorgarligingizni aniq boshqaring.",
+          "primaryCtaLabel": "Yo‘nalishlarga o‘tish",
+          "imageUrl": "/src/assets/images/airly_card_analitika_1795687253549.jpg",
+          "imageAlt": "Talaba STEM laboratoriya va tahlil studiyasida",
+          "imageTitle": "O‘zlashtirish Analitikasi",
+          "imageSubtitle": "Fanlar kesimidagi aniqlik, vaqt dinamikasi va reyting",
+          "focalX": 50,
+          "focalY": 48,
+          "imageScale": 100,
+          "overlayOpacity": 36,
+          "visible": true
+        },
+        "home": {
+          "id": "home",
+          "badge": "Akademik Modullar · 25 Bilet · 6 Dars Moduli",
+          "title": "Akademik Modullar O‘quv va Imtihon Markazi",
+          "description": "Huquq va davlat, tarix va ma’naviyat, mantiqiy tahlil, matematika va fizika bo‘yicha bosqichli darslar, 10 ta 110 ballik kompleks bilet hamda 15 ta Fan va Texnologiya bileti.",
+          "primaryCtaLabel": "1-biletni boshlash",
+          "imageUrl": "/src/assets/images/airly_card_modullar_1795687251536.jpg",
+          "imageAlt": "Akademik modullar qo‘llanmasi va ochiq darsliklar",
+          "imageTitle": "Akademik Nazariya va Tahlil",
+          "imageSubtitle": "Har bir mavzu bo‘yicha konspekt, mini-test va tahlil",
+          "focalX": 50,
+          "focalY": 46,
+          "imageScale": 102,
+          "overlayOpacity": 36,
+          "visible": true
+        },
+        "dtm": {
+          "id": "dtm",
+          "badge": "OTM Kirish Imtihoni · 189.0 ball",
+          "title": "DTM Trening — 12 ta Fakultet va Interaktiv Laboratoriya",
+          "description": "Matematika+Fizika, Biologiya+Kimyo, Tarix+Huquq kabi 12 ta yo‘nalish, 6 000 ta savol, kinematika parabolasi va Om qonuni laboratoriya simulyatori.",
+          "primaryCtaLabel": "90 talik DTM imtihonni boshlash",
+          "imageUrl": "/src/assets/images/airly_card_dtm_1795687252042.jpg",
+          "imageAlt": "STEM va DTM laboratoriya mashg‘uloti darsliklari",
+          "imageTitle": "DTM 2026 · STEM Studiyasi",
+          "imageSubtitle": "12 ta yo‘nalish · 500 tadan mavzulashtirilgan savol",
+          "focalX": 50,
+          "focalY": 46,
+          "imageScale": 100,
+          "overlayOpacity": 36,
+          "visible": true
+        },
+        "sertifikat": {
+          "id": "sertifikat",
+          "badge": "Sertifikatlash Markazi · 25 Yo‘nalish",
+          "title": "Milliy Sertifikat — 12 500 ta Mavzulashtirilgan Savol",
+          "description": "20 ta fan va 5 ta chet tili bo‘yicha nazariy qo‘llanmalar va 500 tadan maxsus savollar fondi. Har bir blokda 100 talik sertifikat sinovi.",
+          "primaryCtaLabel": "Tasodifiy 100 talik test",
+          "imageUrl": "/src/assets/images/airly_card_sertifikat_1795687252143.jpg",
+          "imageAlt": "Rasmiy Milliy Sertifikat medali va imtihon materiallari",
+          "imageTitle": "Milliy Sertifikat · A+ Standart",
+          "imageSubtitle": "20 ta fan va 5 ta til × 500 tadan savol bazasi",
+          "focalX": 50,
+          "focalY": 46,
+          "imageScale": 100,
+          "overlayOpacity": 36,
+          "visible": true
+        },
+        "audiobooks": {
+          "id": "audiobooks",
+          "badge": "Audio Kitoblar Studiyasi · PDF -> Tabiiy Inson Ovozi",
+          "title": "PDF Kitoblarni Tabiiy Audio Kitobga Aylantiring",
+          "description": "Istalgan PDF darslik yoki konspektni yuklang: sun’iy intellekt imlo, OCR va satr uzilish xatolarini tuzatadi va boblarni jonli inson ovozida o‘qib beradi.",
+          "primaryCtaLabel": "PDF yuklash",
+          "imageUrl": "/src/assets/images/airly_audiobook_studio_1795853630869.jpg",
+          "imageAlt": "Minimalist studiyada quloqchin va ochiq kitob",
+          "imageTitle": "Jonli Ovozli Audio Kitoblar",
+          "imageSubtitle": "AI matn tahriri · Tabiiy talaffuz · Boblar pleeri",
+          "focalX": 50,
+          "focalY": 50,
+          "imageScale": 100,
+          "overlayOpacity": 34,
+          "visible": true
+        },
+        "profile": {
+          "id": "profile",
+          "badge": "Shaxsiy Kabinet va Yutuqlar",
+          "title": "Mening Profilim va O‘zlashtirish Studiyasi",
+          "description": "Avatar va banneringizni sozlang, har bir fan bo‘yicha radial o‘zlashtirish ko‘rsatkichlarini kuzating, hisob xavfsizligini boshqaring va natijalarni HTML shaklda saqlang.",
+          "primaryCtaLabel": "Profilni tahrirlash",
+          "imageUrl": "/src/assets/images/airly_card_kutubxona_1795687253510.jpg",
+          "imageAlt": "Talaba shaxsiy kabineti va yutuqlar kutubxonasi",
+          "imageTitle": "Shaxsiy O‘zlashtirish Kabineti",
+          "imageSubtitle": "Radial progress, XP daraja va xavfsizlik boshqaruvi",
+          "focalX": 50,
+          "focalY": 48,
+          "imageScale": 100,
+          "overlayOpacity": 36,
+          "visible": true
+        },
+        "tickets": {
+          "id": "tickets",
+          "badge": "100 Savol · 110 Ball · 90 Daqiqa",
+          "title": "Kompleks Imtihon Biletlari (1–10)",
+          "description": "Har bir biletda huquq va davlat, tarix va ma’naviyat, mantiq, matematika va fizika fanlari jamlangan. O‘quv yoki imtihon rejimini tanlang.",
+          "primaryCtaLabel": "1-biletni boshlash",
+          "imageUrl": "/src/assets/images/airly_card_modullar_1795687251536.jpg",
+          "imageAlt": "Akademik modullar kompleks imtihon biletlari",
+          "imageTitle": "10 ta Kompleks Bilet",
+          "imageSubtitle": "O‘quv rejimi va 90 daqiqalik rasmiy nazorat",
+          "focalX": 50,
+          "focalY": 46,
+          "imageScale": 102,
+          "overlayOpacity": 36,
+          "visible": true
+        },
+        "qurollar": {
+          "id": "qurollar",
+          "badge": "Fan va Texnologiya · 15 Bilet",
+          "title": "Fan va Texnologiya Modullari (1 800 Savol)",
+          "description": "60 ta fundamental fan va texnologiya modulining (fizika, matematika, informatika, kimyo, biologiya, iqtisodiyot) rasmiy o‘quv pasporti, qiyosiy tahlili va 15 ta bilet.",
+          "primaryCtaLabel": "Tanlangan biletni boshlash",
+          "imageUrl": "/src/assets/images/airly_stem_engineering_hero_1795853631326.jpg",
+          "imageAlt": "Yorug‘ laboratoriyada optik prizma, ossillograf va fizika darsligi",
+          "imageTitle": "15 Bilet · 60 STEM Moduli",
+          "imageSubtitle": "Fizika, AI, algoritmlar va 120 savollik sinov",
+          "focalX": 50,
+          "focalY": 48,
+          "imageScale": 102,
+          "overlayOpacity": 36,
+          "visible": true
+        },
+        "catalog": {
+          "id": "catalog",
+          "badge": "Bilimlar Xazinasi · To‘liq Katalog",
+          "title": "2 500 ta Tahliliy Savol Bazasi",
+          "description": "700 ta akademik fanlar va 1 800 ta Fan va Texnologiya savollari bo‘yicha tezkor qidiruv hamda har bir variant uchun professor izohi.",
+          "primaryCtaLabel": "Akademik Modullarga qaytish",
+          "imageUrl": "/src/assets/images/airly_card_kutubxona_1795687253510.jpg",
+          "imageAlt": "Savollar katalogi va akademik kutubxona",
+          "imageTitle": "Mantiqiy Tuzoq va Izohlar",
+          "imageSubtitle": "Har bir savol uchun 4 variantli batafsil tahlil",
+          "focalX": 50,
+          "focalY": 46,
+          "imageScale": 102,
+          "overlayOpacity": 36,
+          "visible": true
+        },
+        "academy-docs": {
+          "id": "academy-docs",
+          "badge": "Huquq, Konspektlar va 60 STEM Moduli",
+          "title": "Huquq, Nazariya va O‘quv Konspektlari",
+          "description": "Konstitutsiya va Ta’lim to‘g‘risidagi qonun, axborot xavfsizligi, Markaziy Osiyo allomalari merosi va 60 ta STEM moduli pasporti interaktiv mini-testlar bilan.",
+          "primaryCtaLabel": "Modullarga qaytish",
+          "imageUrl": "/src/assets/images/airly_card_modullar_1795687251536.jpg",
+          "imageAlt": "Konstitutsiya, ta’lim qonunlari va STEM konspektlari",
+          "imageTitle": "Interaktiv O‘quv Studiyasi",
+          "imageSubtitle": "Konspekt, modda, mini-test va o‘zlashtirish nazorati",
+          "focalX": 50,
+          "focalY": 46,
+          "imageScale": 102,
+          "overlayOpacity": 36,
+          "visible": true
+        }
+      },
+      "navigation": [
+        {
+          "id": "platform",
+          "label": "Asosiy",
+          "mobileLabel": "Asosiy",
+          "visible": true,
+          "order": 1
+        },
+        {
+          "id": "dashboard",
+          "label": "Samaradorlik",
+          "mobileLabel": "Tahlil",
+          "visible": true,
+          "order": 2
+        },
+        {
+          "id": "home",
+          "label": "Akademik Modullar",
+          "mobileLabel": "Modullar",
+          "visible": true,
+          "order": 3
+        },
+        {
+          "id": "dtm",
+          "label": "DTM Trening",
+          "mobileLabel": "DTM",
+          "visible": true,
+          "order": 4
+        },
+        {
+          "id": "sertifikat",
+          "label": "Milliy Sertifikat",
+          "mobileLabel": "Sertifikat",
+          "visible": true,
+          "order": 5
+        },
+        {
+          "id": "audiobooks",
+          "label": "Audio Kitoblar",
+          "mobileLabel": "Audio",
+          "visible": true,
+          "order": 6
+        }
+      ],
+      "pages": [
+        {
+          "id": "platform",
+          "title": "Asosiy sahifa",
+          "subtitle": "O‘quv yo‘li va kunlik vazifa",
+          "enabled": true,
+          "order": 1
+        },
+        {
+          "id": "dashboard",
+          "title": "Samaradorlik",
+          "subtitle": "Recharts analitika va reyting",
+          "enabled": true,
+          "order": 2
+        },
+        {
+          "id": "home",
+          "title": "Akademik Modullar",
+          "subtitle": "700 asosiy + 1800 STEM fan",
+          "enabled": true,
+          "order": 3
+        },
+        {
+          "id": "dtm",
+          "title": "DTM Trening",
+          "subtitle": "12 OTM fakulteti × 500 savol",
+          "enabled": true,
+          "order": 4
+        },
+        {
+          "id": "sertifikat",
+          "title": "Milliy Sertifikat",
+          "subtitle": "25 fan va til × 500 savol",
+          "enabled": true,
+          "order": 5
+        },
+        {
+          "id": "audiobooks",
+          "title": "Audio Kitoblar",
+          "subtitle": "PDF tahriri va jonli inson ovozi",
+          "enabled": true,
+          "order": 6
+        },
+        {
+          "id": "profile",
+          "title": "Mening Profilim",
+          "subtitle": "Shaxsiy kabinet va radial tahlil",
+          "enabled": true,
+          "order": 7
+        }
+      ],
+      "features": {
+        "academyEnabled": true,
+        "dtmEnabled": true,
+        "sertifikatEnabled": true,
+        "dashboardEnabled": true,
+        "dailyMissionEnabled": true,
+        "leaderboardEnabled": true,
+        "achievementsEnabled": true,
+        "announcementsEnabled": false,
+        "htmlExportEnabled": true,
+        "threeSceneEnabled": true
+      },
+      "content": {
+        "siteBrandTitle": "O‘quv platformasi",
+        "siteBrandSubtitle": "Raqamli Ta’lim Ekotizimi · Airly Studio",
+        "announcementBanner": "O‘quv platformasi: DTM Trening, Milliy Sertifikat, Akademik Modullar va Audio Kitoblar studiyasi faol!",
+        "footerSummary": "O‘quv platformasi · DTM Trening, Milliy Sertifikat, Akademik Modullar & Audio Kitoblar",
+        "footerCreator": "created by xurramov",
+        "academyDescription": "Huquq va Konstitutsiya, tarixiy meros konspektlari, 10 ta kompleks imtihon bileti va 15 ta Fan va Texnologiya bileti.",
+        "dtmDescription": "Matematika+Fizika, Biologiya+Kimyo, Tarix+Huquq kabi 12 ta yo‘nalish va 189.0 ballik 90 talik imtihon.",
+        "sertifikatDescription": "20 ta fan va 5 ta tilning har birida 500 tadan mavzulashtirilgan test — har kirganda 100 talik test bloki.",
+        "dailyMissionHeading": "Kunlik Vazifa (Daily Mission · 5 ta savol)"
+      }
+    },
+    "previousSnapshots": []
+  },
+  "uploadedMedia": [],
+  "attempts": [],
+  "auditLogs": [
+    {
+      "id": "audit-c995786c-1f17-4800-9bac-fee25399ea4d",
+      "timestamp": 1796117136834,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "config.draft_update",
+      "target": "platform_config",
+      "summary": "Qoralama konfiguratsiya yangilandi: design"
+    },
+    {
+      "id": "audit-15c95b5c-e358-43fc-a2c1-84b46561b833",
+      "timestamp": 1796117115885,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "config.draft_update",
+      "target": "platform_config",
+      "summary": "Qoralama konfiguratsiya yangilandi: design"
+    },
+    {
+      "id": "audit-95d122a3-f347-4ce6-8b2a-7ec691c81b56",
+      "timestamp": 1796016353143,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-358c1282-88e5-4d49-8ea2-0a5e4eb05c79",
+      "timestamp": 1796015845930,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-c7aef3ce-ec52-4b59-85ad-d4ffaad80a1f",
+      "timestamp": 1796015714852,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-cbed78fd-d07f-44ae-943b-ead58e6d1d84",
+      "timestamp": 1796015314541,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-04307799-dcf8-4963-8516-0192617fc13b",
+      "timestamp": 1796015242230,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-74375c6c-4117-41cd-8500-2a8f5c08fb6b",
+      "timestamp": 1796015056014,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-6252073e-6062-4ffe-8968-d795abb9494f",
+      "timestamp": 1796014982937,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-554e9b2a-788a-465e-a486-eb70b7da80a3",
+      "timestamp": 1795856094148,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-debbe395-a1e6-4555-8c86-700616fcffd2",
+      "timestamp": 1795856013390,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-456eecb2-e8ad-4b1f-97bd-34629e2744fb",
+      "timestamp": 1795855832806,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-f4886a1f-2c12-4452-a734-22d5c4c54f6a",
+      "timestamp": 1795855756168,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-b041534c-2297-4a33-831e-ca98de78ece9",
+      "timestamp": 1795855685816,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-9405d807-613c-40d9-9ed1-b4f8ca2df7c2",
+      "timestamp": 1795855568108,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-fb592237-e7e4-45b1-a5f5-a4f23817985f",
+      "timestamp": 1795855501967,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-a248cd24-23c7-4221-8f20-997e692060b3",
+      "timestamp": 1795855439158,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-b62a1485-7c42-4fa5-87c8-6d26767d7f28",
+      "timestamp": 1795855339332,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-0d153b42-ce70-408d-b731-d6ff85b6c4e7",
+      "timestamp": 1795855306355,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-532fa473-b249-4365-bf18-9f41bb0a3649",
+      "timestamp": 1795855220904,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-7e1c89c0-fe3f-4bba-8207-6de7ac39ccc3",
+      "timestamp": 1795855170818,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-15bf06b4-fbcb-4134-a991-646f82945358",
+      "timestamp": 1795855077704,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-26b2a4f0-7408-47c8-8728-3ebb6f6faa8b",
+      "timestamp": 1795855026676,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-bd741645-d8b5-4d40-b87f-bc3c5744cb13",
+      "timestamp": 1795854949694,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-0a3ca3f4-95d5-40b2-b346-88174c512715",
+      "timestamp": 1795854873073,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-8bf3639a-53eb-4964-91f0-2bcd06371abe",
+      "timestamp": 1795854737833,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-1f42fbaf-af1e-4674-b8dc-90df0081d6bb",
+      "timestamp": 1795854665046,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-ee2f550b-2245-4eff-8eba-c2e05f274a54",
+      "timestamp": 1795771737985,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-d1836994-c108-439c-ba75-6376efc67f07",
+      "timestamp": 1795771562858,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-cb05f5ec-4f0b-4dea-bcd1-ee8294065d17",
+      "timestamp": 1795771321422,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-6d7104b2-88bd-4ea8-a78a-01d540726bb1",
+      "timestamp": 1795771172848,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-104ac547-1b8f-4e50-9d14-14e32bcf44fa",
+      "timestamp": 1795770569551,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-8f19803c-ba16-4d50-a7d3-03b9163f7588",
+      "timestamp": 1795767332395,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-333fbd30-8210-45b2-aceb-358406219b4b",
+      "timestamp": 1795767051589,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-8fcecef0-50f0-422c-a873-7cf4d02af0b4",
+      "timestamp": 1795767006839,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-9d895966-933e-430a-aeb8-02265c9f1689",
+      "timestamp": 1795687901668,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-92ee024d-a50a-4a13-8f46-70f21c629d0a",
+      "timestamp": 1795687608906,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-29ef27a3-4399-4efb-92d7-ed5551dc8c6a",
+      "timestamp": 1795686770896,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-9cfaf124-056a-401a-8c1b-5a5557c8253b",
+      "timestamp": 1795686754082,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-21f42f88-5a29-4dbe-bbd3-c9ce7ec59216",
+      "timestamp": 1795686552699,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-1c2af35d-416f-4f00-9299-54066eef17a5",
+      "timestamp": 1795684325489,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-5fd74f27-ee74-4cc2-b1f8-2b464297947d",
+      "timestamp": 1795684138387,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-41accb6f-ec1c-4972-87de-44ca74173c42",
+      "timestamp": 1795683413926,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-90e4205f-7cb6-4548-9a95-314dacddb058",
+      "timestamp": 1795424622760,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "auth.login",
+      "target": "alpha",
+      "summary": "@alpha (OWNER) tizimga kirdi"
+    },
+    {
+      "id": "audit-5945966a-3a52-4f87-b6f4-3b648286527a",
+      "timestamp": 1795424476845,
+      "actorId": "owner-alpha",
+      "actorUsername": "alpha",
+      "actorRole": "OWNER",
+      "action": "owner.bootstrap",
+      "target": "alpha",
+      "summary": "Platforma OWNER (@alpha) hisobi xavfsiz tarzda faollashtirildi"
+    }
+  ],
+  "scheduledClasses": [],
+  "communityPosts": []
+}

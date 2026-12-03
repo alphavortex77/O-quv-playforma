@@ -1,0 +1,8 @@
+{
+  "name": "O‘quv platformasi — Raqamli Ta’lim Ekotizimi",
+  "description": "DTM Trening (12 fakultet), Milliy Sertifikat (25 fan va til), Akademik modullar (2 500 savol), AI Audio Kitoblar studiyasi va shaxsiy samaradorlik analitikasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

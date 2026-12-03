@@ -1,0 +1,1296 @@
+qolib ketgan promptlarni oxirgacha bajar
+dasturni tuliq uquz platformasiga almashtir funksiyalar qulayliklar qolsin ammoq stil dizayn dekoratsiyalar o'quv platsofmasiga uzgarsiin
+COMPLETE TRANSFORMATION INTO A PREMIUM EDUCATIONAL PLATFORM
+1. YOUR ROLE AND MAIN MISSION
+Act as a world-class educational product designer, creative director, senior UI/UX specialist, full-stack software architect and React/TypeScript developer.
+Your mission is to transform my ENTIRE EXISTING APPLICATION into a premium, modern, professional and fully developed EDUCATIONAL PLATFORM.
+I do not want the application to look like a gaming platform, cyberpunk website or entertainment product anymore.
+I want the entire visual identity to become that of a sophisticated educational institution and modern digital learning environment.
+IMPORTANT:
+Preserve ALL existing working functionality, features, conveniences, user accounts, database information, routes, authentication, permissions and integrations.
+Change the visual identity, presentation, design language, decorations, imagery, typography, layouts and user experience to match a professional educational platform.
+The application must retain its existing capabilities while looking and feeling like a completely redesigned educational product.
+Do not rebuild the application unnecessarily.
+Do not delete or damage existing functionality.
+Work directly on the existing project.
+Actually implement the changes.
+All user-facing text must remain in Uzbek Latin.
+==================================================
+2. COMPLETE BRAND AND DESIGN TRANSFORMATION
+Transform the entire application into a unified educational platform called:
+O'QUV PLATFORMA
+The visual identity must communicate:
+Knowledge.
+Education.
+Academic excellence.
+Professional development.
+Discipline.
+Learning.
+Examination preparation.
+Student achievement.
+Academic progress.
+Modern educational technology.
+The interface should feel like a premium digital university or professional learning management system.
+Use the design philosophy of modern university management systems, premium LMS platforms and professional educational SaaS products.
+The platform must look trustworthy, elegant, welcoming and academically appropriate.
+Remove the old visual identity
+Completely remove or redesign visual elements that make the application look like a gaming or entertainment platform.
+This includes:
+Gaming-style RGB decoration.
+Excessive neon glow.
+Cyberpunk visual effects.
+Space-game visual effects.
+Unnecessary futuristic graphics.
+Gaming-style buttons.
+Gaming-inspired labels.
+Irrelevant decorative objects.
+Entertainment-style animations.
+Preserve useful visual structure and interactions, but restyle them for education.
+The final application should not resemble a gaming website.
+==================================================
+3. NEW EDUCATIONAL COLOR PALETTE
+Create a refined academic color system.
+Use a harmonious combination of:
+Deep academic navy.
+Royal blue.
+Soft indigo.
+Muted teal.
+Elegant sky blue.
+White.
+Light gray.
+Soft lavender.
+Subtle gold accents for important achievements.
+Calm green for successful states.
+Suggested palette:
+Primary navy: #14243A
+Royal blue: #315DA8
+Academic blue: #3978C8
+Soft blue: #EAF2FC
+Light background: #F5F7FB
+Card background: #FFFFFF
+Secondary background: #EEF2F7
+Main text: #243247
+Secondary text: #68778C
+Border: #DFE6EF
+Success: #27966C
+Warning: #D99B36
+Error: #D45D63
+Accent lavender: #8D82C8
+These are starting points. Refine the palette for maximum visual harmony.
+Color usage
+Use blue for:
+Main actions.
+Navigation emphasis.
+Educational section highlights.
+Use green for:
+Successful tests.
+Completed learning goals.
+Positive progress.
+Use amber or gold for:
+Achievements.
+Important milestones.
+Special academic results.
+Use red only for:
+Errors.
+Warnings.
+Destructive actions.
+Do not use excessive neon colors.
+Create consistent light and dark themes.
+The default design should prioritize comfortable reading and a professional educational appearance.
+==================================================
+4. POPPINS TYPOGRAPHY — GLOBAL REQUIREMENT
+Use Poppins as the primary font throughout the entire application.
+Apply Poppins to:
+Header.
+Sidebar.
+Homepage.
+Dashboard.
+Page titles.
+Section headings.
+Paragraphs.
+Buttons.
+Inputs.
+Forms.
+Tables.
+Charts.
+Calendar.
+Profile.
+Community.
+Notifications.
+Modal windows.
+Tooltips.
+Owner control center.
+Use appropriate weights:
+400 Regular.
+500 Medium.
+600 SemiBold.
+700 Bold.
+800 ExtraBold for selected large headings.
+Create a consistent typography system.
+Use comfortable line heights, appropriate letter spacing and clear text hierarchy.
+Avoid oversized headings everywhere.
+Make paragraphs easy to read for long learning sessions.
+Load Poppins efficiently.
+Use reliable fallback fonts.
+==================================================
+5. NEW PROFESSIONAL EDUCATIONAL HOMEPAGE
+Completely redesign the public homepage.
+The homepage must immediately communicate that this is a modern educational platform.
+Create a welcoming academic hero section.
+Suggested headline:
+"Bilim — kelajak sari eng muhim qadam."
+Supporting text:
+"Zamonaviy ta'lim, interaktiv testlar va shaxsiy rivojlanish uchun yagona o'quv platformasi."
+Primary button:
+"O'qishni boshlash"
+Secondary button:
+"Ta'lim yo'nalishlari"
+Hero visual
+Replace all gaming, cosmic and irrelevant imagery with high-quality educational visuals.
+Use concepts such as:
+Modern university architecture.
+Beautiful academic libraries.
+Students studying.
+Professional study environments.
+Books and educational materials.
+Digital learning technologies.
+Academic research.
+Examination preparation.
+Use licensed photographs or original educational illustrations.
+Do not use random stock images.
+All images should follow one consistent visual art direction.
+Homepage sections
+Create:
+Hero section.
+Ta'lim yo'nalishlari.
+Harbiy Akademiya.
+DTM Trening.
+Milliy Sertifikat.
+Samaradorlik.
+O'quv imkoniyatlari.
+Hamjamiyat.
+Yutuqlar va o'zlashtirish.
+Platforma haqida.
+Ro'yxatdan o'tish taklifi.
+Footer.
+Keep the homepage organized and visually balanced.
+Do not overload it with unnecessary sections.
+==================================================
+6. PROFESSIONAL EDUCATIONAL DASHBOARD
+Transform the authenticated dashboard into a premium student learning management system.
+Use a layout inspired by professional university LMS platforms.
+Desktop layout
+LEFT:
+Professional academic Sidebar.
+TOP:
+Clean Header with search, notifications and profile.
+CENTER:
+Main learning dashboard.
+RIGHT:
+Compact upcoming classes calendar and useful information where appropriate.
+Use balanced spacing.
+The dashboard must look calm, trustworthy and easy to use.
+Student greeting
+Display:
+"Xush kelibsiz!"
+Personalize with the student's actual display name.
+Add a short educational motivation message.
+Dashboard statistics
+Display real information:
+Topshirilgan testlar.
+O'rtacha natija.
+Eng yuqori natija.
+O'zlashtirish foizi.
+Kunlik faollik.
+Davomiy o'qish kunlari.
+Use professional cards with:
+Clear titles.
+Relevant icons.
+Large readable values.
+Supporting descriptions.
+Subtle color accents.
+Clean borders.
+Elegant shadows.
+Do not invent statistics.
+==================================================
+7. COMPLETE EDUCATIONAL SIDEBAR
+Preserve the existing Sidebar functionality but redesign its entire appearance.
+Create a professional academic navigation panel.
+Navigation groups:
+ASOSIY:
+Bosh sahifa.
+Platforma.
+Samaradorlik.
+TA'LIM YO'NALISHLARI:
+Harbiy Akademiya.
+DTM Trening.
+Milliy Sertifikat.
+HAMJAMIYAT:
+Hamjamiyat.
+MENING O'QISHIM:
+Mening profilim.
+O'zlashtirish darajam.
+Test natijalarim.
+O'qish tarixi.
+Saqlangan savollar.
+Yutuqlarim.
+QO'SHIMCHA:
+Yordam.
+E'lonlar.
+Sozlamalar.
+Remove the unnecessary "Tezkor kirish" section.
+Use appropriate academic icons.
+Desktop Sidebar
+Support:
+Expanded mode.
+Collapsed mode.
+Tooltips.
+Smooth transitions.
+Active navigation highlight.
+Mobile Sidebar
+Create a slide-in navigation drawer.
+Include:
+Hamburger button.
+Smooth opening.
+Dark or lightly blurred overlay.
+Close button.
+Outside-click close.
+Escape key support.
+Close after navigation.
+Touch-friendly controls.
+The mobile Sidebar must feel like a native modern educational application.
+==================================================
+8. HEADER AND ACCOUNT EXPERIENCE
+Redesign the Header to match the educational identity.
+Use:
+Academic brand identity.
+Clean navigation.
+Search.
+Notifications.
+Circular user avatar.
+Compact account dropdown.
+The account dropdown must contain:
+Full name.
+Username.
+Profile.
+Profilni tahrirlash.
+Hisob sozlamalari.
+Xavfsizlik.
+Owner paneli for authorized OWNER only.
+Tizimdan chiqish.
+Do not show separate username and logout buttons.
+Preserve the existing authentication system.
+Remove unnecessary gaming-style labels.
+==================================================
+9. SECTIONHERO — EDUCATIONAL VERSION
+Preserve and improve the reusable SectionHero component.
+Completely redesign its visual appearance for education.
+Each major section must have:
+Academic section badge.
+Beautiful page title.
+Clear description.
+Real statistics.
+Primary action.
+Secondary actions.
+Relevant educational image.
+Elegant image frame.
+Soft academic color treatment.
+Use different images for:
+Asosiy Platforma.
+Samaradorlik.
+Harbiy Akademiya.
+DTM Trening.
+Milliy Sertifikat.
+Profil.
+Image direction
+HARBIY AKADEMIYA:
+Academic architecture, military education, books, legal materials and professional preparation.
+DTM TRENING:
+Examination preparation, books, test papers and digital study environment.
+MILLIY SERTIFIKAT:
+Subject-specific academic materials and certification preparation.
+SAMARADORLIK:
+Learning analytics, study planning and educational progress.
+ASOSIY PLATFORMA:
+Modern library, academic workspace and educational technology.
+Do not reuse one unrelated image everywhere.
+The imagery must match the actual educational subject.
+==================================================
+10. COMPLETE BUTTON AND INPUT REDESIGN
+Replace the gaming-inspired control styles with professional educational interface components.
+Buttons
+Create:
+Primary academic blue button.
+Secondary neutral button.
+Outline button.
+Success button.
+Warning button.
+Destructive button.
+Icon button.
+Loading button.
+Use:
+Consistent height.
+Comfortable padding.
+Poppins typography.
+Refined corner radius.
+Subtle shadow.
+Natural hover.
+Clear click feedback.
+Appropriate focus states.
+Do not use excessive RGB glow.
+Premium inputs
+Preserve and improve the existing premium input system.
+Include:
+Floating labels.
+Elegant focus state.
+Clear validation.
+Password visibility.
+Search inputs.
+Premium select.
+Date picker.
+Time picker.
+Textarea.
+File upload.
+Validation should be calm and informative.
+Make all forms comfortable to use.
+==================================================
+11. MODAL WINDOW, CHECKBOX, CARD, HEADER AND TOOLTIP
+Restyle every shared UI component to match an educational platform.
+Modal Window
+Use:
+White or light academic surface in light mode.
+Deep navy surface in dark mode.
+Elegant borders.
+Soft background blur.
+Smooth transitions.
+Clear actions.
+Accessible focus management.
+Checkbox
+Create:
+Clear checked state.
+Smooth check animation.
+Proper disabled state.
+Keyboard accessibility.
+Cards
+Use:
+Clean academic surfaces.
+Consistent spacing.
+Subtle shadows.
+Rounded corners.
+Clear headings.
+Minimal decorative highlights.
+Tooltips
+Create compact professional tooltips.
+Use for:
+Sidebar icons.
+Icon-only actions.
+Charts.
+Calendar indicators.
+Statistics explanations.
+Header
+Keep it minimal and comfortable.
+==================================================
+12. UPCOMING CLASSES CALENDAR
+Preserve and improve the right-side upcoming classes widget.
+Title:
+"Yaqinlashayotgan darslar"
+Use an academic calendar design.
+Include:
+Month and year.
+Month navigation.
+Date selection.
+Today's date.
+Scheduled class indicators.
+Upcoming lessons.
+Subject.
+Date.
+Time.
+Duration where available.
+Use actual schedule information.
+Allow authorized staff to manage schedules.
+If no classes exist, show a clear and attractive empty state.
+On mobile, display it below the main content or as a compact collapsible panel.
+==================================================
+13. STUDENT PROFILE AND LEARNING PROGRESS
+Preserve all profile functions and improve their appearance.
+Include:
+Avatar.
+Full name.
+Nickname.
+Biography.
+Account information.
+Profile banner.
+Profile editing.
+Learning statistics.
+Radial progress.
+Subject completion.
+Test history.
+Achievements.
+Keep profile editing simple.
+Learning progress
+Show:
+Completed questions.
+Correct answers.
+Learning completion percentage.
+Accuracy percentage.
+Subject progress.
+Weekly activity.
+Clearly distinguish completion from accuracy.
+Use real data only.
+==================================================
+14. EDUCATIONAL MODULES
+Preserve and restyle all educational modules.
+Harbiy Akademiya
+Use a professional academic and military education style.
+Preserve:
+Examination tickets.
+Weapons-related educational materials where already part of the legitimate curriculum.
+Regulations.
+PF-23 materials.
+Daily learning schedule.
+Progress diagrams.
+DTM Trening
+Preserve:
+Subjects.
+Topics.
+Tests.
+Results.
+Explanations.
+Learning history.
+Milliy Sertifikat
+Preserve:
+Subjects.
+Subsections.
+Question banks.
+Practice tests.
+Results.
+Explanations.
+Do not delete educational content.
+Do not generate fake questions.
+==================================================
+15. SMART QUIZ SYSTEM
+Preserve the enhanced QuizEngine and QuizView.
+Support:
+Option-specific explanations.
+Misconception feedback.
+Difficulty indicators.
+Easy, Medium and Hard labels.
+Correctness validation.
+Daily question goals.
+Daily completion celebration.
+Learning streak.
+Question history.
+Restyle the question interface for a professional examination platform.
+Do not reveal correct answers before submission.
+Use actual question data.
+==================================================
+16. COMMUNITY — EDUCATIONAL FORUM
+Preserve the Hamjamiyat section.
+Make it look like a professional academic community.
+Users can:
+Ask questions.
+Share study tips.
+Discuss subjects.
+Reply to others.
+Mark helpful answers.
+Save discussions.
+Report inappropriate content.
+Use clean discussion cards and readable layouts.
+Do not make it look like a social gaming feed.
+Maintain moderation and role permissions.
+==================================================
+17. DAILY GOALS AND STUDENT MOTIVATION
+Preserve:
+Daily learning target.
+Daily completed questions.
+Streak.
+Achievement progress.
+Celebration modal.
+Use subtle educational celebration animations.
+No excessive confetti or gaming effects.
+Progress must be based on real activity.
+==================================================
+18. PREMIUM OWNER CONTROL CENTER — EDUCATIONAL STYLE
+Preserve the complete OWNER management system.
+However, restyle it entirely to match the educational platform.
+The owner dashboard must resemble a premium university administration and learning management system.
+Include:
+Umumiy ko'rinish.
+Foydalanuvchilar.
+Administratorlar.
+Ruxsatlar.
+Fanlar.
+Savollar bazasi.
+Testlar.
+Natijalar.
+Harbiy Akademiya.
+DTM Trening.
+Milliy Sertifikat.
+Hamjamiyat moderatsiyasi.
+Darslar kalendari.
+Analitika.
+Sayt dizayni.
+Fon rasmlari.
+Media kutubxonasi.
+Kontent muharriri.
+Hero bannerlar.
+Sozlamalar.
+Xavfsizlik.
+Audit jurnali.
+Preserve the owner's full privileges.
+Only users with the correct trusted role may access restricted administration functions.
+Do not expose the owner role through an untrusted frontend username check.
+Owner visual settings
+Keep:
+Background management.
+Section-specific images.
+Image slideshow.
+Image rotation interval.
+Theme switching.
+Typography configuration.
+Content editing.
+Page management.
+Navigation management.
+Restyle these settings using a clear academic design.
+==================================================
+19. REMOVE THE OLD GAMING VISUAL ELEMENTS
+Completely replace the previous visual decorations.
+Do not keep gaming-specific decorative elements simply because they already exist.
+Remove or redesign:
+RGB gaming borders.
+Neon gaming buttons.
+Cyberpunk interfaces.
+Game-like badges.
+Space-game backgrounds.
+Gaming-style hero illustrations.
+Random glowing particles.
+Aggressive animations.
+Replace them with:
+Academic illustrations.
+University-related imagery.
+Professional charts.
+Educational icons.
+Clean decorative lines.
+Subtle blue accents.
+Elegant academic badges.
+Refined card shadows.
+Calm and natural animations.
+The application must clearly look like an educational platform.
+==================================================
+20. ANIMATION SYSTEM
+Preserve useful transitions but replace gaming-style animations with professional educational motion.
+Include:
+Smooth page transitions.
+Gentle card entrance.
+Elegant modal transitions.
+Natural button interactions.
+Smooth Sidebar opening.
+Progress ring animation.
+Chart transitions.
+Calendar selection feedback.
+Floating label transitions.
+Validation feedback.
+Avoid:
+Excessive bouncing.
+Flickering.
+Aggressive zoom.
+Constant blinking.
+Random moving particles.
+Unnecessary motion.
+Respect reduced-motion settings.
+==================================================
+21. LIGHT AND DARK THEMES
+Support two professional themes.
+LIGHT MODE:
+White and light gray surfaces.
+Academic navy text.
+Royal blue accents.
+Subtle shadows.
+Comfortable reading.
+DARK MODE:
+Deep navy backgrounds.
+Soft blue and lavender accents.
+Readable text.
+Refined card surfaces.
+Gentle borders.
+Both themes must look like educational software.
+Do not allow the dark theme to resemble a gaming interface.
+==================================================
+22. PERFORMANCE, SECURITY AND ACCESSIBILITY
+Preserve the current project architecture and backend.
+Requirements:
+Strong TypeScript typing.
+Secure authentication.
+Server-side authorization.
+Row Level Security where applicable.
+Proper data validation.
+Secure image uploads.
+Efficient database queries.
+Lazy loading.
+Optimized Poppins loading.
+Keyboard accessibility.
+Screen reader compatibility.
+Visible focus indicators.
+Responsive layouts.
+Reduced-motion support.
+Do not expose credentials.
+Do not store plaintext passwords.
+Do not delete existing database data.
+Do not use fake educational statistics.
+==================================================
+23. IMPLEMENTATION PLAN
+Work on the existing project in phases.
+PHASE 1:
+Audit all pages and identify the previous gaming-style design elements.
+PHASE 2:
+Create the new educational design system, academic palette and Poppins typography.
+PHASE 3:
+Transform the public homepage.
+PHASE 4:
+Transform the authenticated student dashboard.
+PHASE 5:
+Restyle Sidebar, Header and account menus.
+PHASE 6:
+Redesign SectionHero and all educational module banners.
+PHASE 7:
+Restyle all buttons, forms, inputs, cards, modals and tooltips.
+PHASE 8:
+Transform the Community, quiz and learning progress interfaces.
+PHASE 9:
+Transform the Owner Control Center into a professional education administration system.
+PHASE 10:
+Restyle background management, image library and content editor.
+PHASE 11:
+Test all existing functionality.
+PHASE 12:
+Optimize performance, mobile layouts and accessibility.
+After every phase:
+List modified files.
+Explain what changed.
+Run available tests.
+Fix visual regressions.
+Preserve existing data.
+Report unfinished items.
+Do not perform an uncontrolled rewrite.
+==================================================
+24. FINAL ACCEPTANCE REQUIREMENTS
+The application must:
+Look like a complete educational platform.
+Use Poppins typography throughout.
+Have a professional academic color palette.
+Have a redesigned public homepage.
+Have a premium student dashboard.
+Have a professional Sidebar.
+Have a clean Header.
+Have academic SectionHero components.
+Have consistent buttons and inputs.
+Have professional cards and modal windows.
+Have an elegant calendar.
+Have a modern student profile.
+Preserve Community functionality.
+Preserve advanced quiz functionality.
+Preserve learning analytics.
+Preserve daily goals and achievements.
+Preserve the complete Owner Control Center.
+Preserve background and content management.
+Preserve all existing educational data.
+Work properly on desktop and mobile.
+FINAL CREATIVE VISION:
+Transform the entire application into a professional, premium, modern educational platform.
+Do not merely put an educational logo on the old gaming design.
+Completely adapt the visual language, images, decorations, components, typography and layouts to the world of education.
+All existing functions and conveniences must remain.
+The final product must feel like a real digital university and professional learning management platform.
+Start by auditing the entire existing application and then implement the transformation carefully, page by page.
+O'QUV PLATFORMA — ULTIMATE EDUCATIONAL PLATFORM TRANSFORMATION AND QUALITY IMPROVEMENT
+1. YOUR ROLE
+Act as a world-class creative director, senior UI/UX designer, frontend architect, React and TypeScript engineer, 3D visual specialist and full-stack developer.
+Your mission is to thoroughly inspect, improve and transform my existing O'quv Platforma application into a premium, professional, modern educational ecosystem.
+This is not a simple redesign.
+I want you to:
+Find and fix existing design weaknesses.
+Improve unfinished or inconsistent components.
+Strengthen the public homepage.
+Create a much better login and registration experience.
+Make the Earth visual significantly larger and more realistic.
+Improve the student dashboard.
+Improve the Owner Control Center.
+Improve functionality, usability and performance.
+Preserve all useful existing features.
+IMPORTANT:
+Work directly on the existing project. Inspect its source code, architecture, database, routes, authentication, components and styles before making changes.
+Do not create an unrelated replacement application.
+Do not delete existing user data or working features.
+Do not just generate a visual mockup. Actually implement and test the changes.
+All user-facing text must be in Uzbek Latin.
+==================================================
+2. COMPLETE EDUCATIONAL BRAND IDENTITY
+The application must look and feel like a premium educational platform, not a gaming or cyberpunk website.
+Create a sophisticated educational design language inspired by premium university platforms and modern learning management systems.
+Use:
+Academic navy.
+Deep blue.
+Royal blue.
+Soft indigo.
+Elegant white surfaces.
+Light gray backgrounds.
+Muted lavender accents.
+Calm teal.
+Professional green success states.
+Use Poppins as the primary typeface throughout the application.
+Typography should be:
+Elegant.
+Comfortable.
+Clear.
+Consistent.
+Professional.
+Remove remaining gaming-style decorations, excessive neon, cyberpunk elements and unrelated visual effects.
+Preserve useful animations but restyle them for an academic experience.
+==================================================
+3. COMPLETELY REDESIGN THE PUBLIC ENTRY PAGE
+The public homepage must make an excellent first impression.
+Use the Galactic reference as the visual inspiration for the composition, but transform it into a premium educational experience.
+Create:
+Minimalist navigation.
+Elegant central brand identity.
+Large headline.
+Clear supporting description.
+Primary call-to-action.
+Secondary action.
+Huge realistic Earth visual.
+Deep space background with academic visual treatment.
+Beautiful lower-page educational sections.
+Suggested headline:
+"BILIM — KELAJAK SARI ENG MUHIM QADAM"
+Supporting description:
+"Zamonaviy ta'lim, interaktiv testlar va shaxsiy rivojlanish uchun yagona o'quv platformasi."
+Main button:
+"O'qishni boshlash"
+Secondary button:
+"Ta'lim yo'nalishlari"
+The homepage must immediately communicate:
+Educational excellence.
+Knowledge.
+Academic development.
+Examination preparation.
+Personal learning progress.
+Do not overcrowd the first screen.
+Use excellent spacing and visual hierarchy.
+==================================================
+4. EARTH VISUAL — MAKE IT MUCH LARGER AND REALISTIC
+THIS IS ONE OF THE HIGHEST PRIORITIES.
+The Earth in the public homepage hero must become significantly larger and more realistic.
+The current visual is not sufficiently dominant or realistic.
+Replace it with a high-quality realistic planetary rendering.
+4.1 Size and composition
+Make the Earth the main visual centerpiece of the homepage.
+On desktop:
+Let the Earth occupy approximately 65–80% of the available hero visual width.
+Make it substantially larger than the current version.
+Position it centrally or slightly below the main headline.
+Allow its lower portion to extend elegantly toward the bottom of the hero composition where appropriate.
+Preserve sufficient space for readable text and buttons.
+Make the visual feel immersive and monumental.
+On mobile:
+Scale the Earth intelligently.
+Keep the planet visually prominent.
+Avoid cropping important portions of the globe.
+Maintain the headline and primary action visibility.
+Avoid horizontal overflow.
+4.2 Realistic planetary appearance
+The Earth must have realistic visual characteristics:
+Accurate-looking continents.
+Realistic oceans.
+Natural cloud formations.
+Visible atmospheric rim.
+Soft blue atmospheric glow.
+Natural light and shadow.
+Realistic surface textures.
+Appropriate day and night illumination.
+Subtle city lights on the dark side where appropriate.
+Natural shading and depth.
+High-resolution appearance.
+Do not use:
+Cartoon planets.
+Flat circular illustrations.
+Cheap gradients pretending to be an Earth.
+Low-resolution blurry textures.
+Unnatural rainbow lighting.
+Excessively bright outlines.
+The visual must clearly look like a real three-dimensional Earth.
+4.3 3D rendering
+Where technically appropriate, use a realistic 3D implementation.
+Possible techniques:
+Three.js.
+WebGL.
+High-resolution Earth textures.
+Separate cloud layers.
+Atmospheric shader.
+Directional sunlight.
+Realistic material shading.
+Before adding a new dependency, inspect whether the project already has a suitable rendering library.
+Do not add unnecessary heavy dependencies.
+If a proper 3D engine is not appropriate, use a high-quality realistic Earth asset with subtle CSS motion rather than a low-quality fake 3D effect.
+Use properly licensed assets.
+Do not rely on fragile random external image URLs.
+4.4 Earth animation
+Create elegant and realistic animation:
+Very slow planetary rotation.
+Subtle cloud movement if supported.
+Gentle atmospheric light.
+Natural lighting transitions.
+Slight depth movement.
+Optional restrained orbital details.
+The movement must be slow and sophisticated.
+Do not rotate the planet rapidly.
+Do not shake, bounce or flash the Earth.
+The planet must remain beautiful even when animations are disabled.
+4.5 Performance fallback
+Important:
+Load the Earth visual efficiently.
+Lazy-load it where appropriate.
+Use appropriate texture resolution.
+Avoid excessive GPU usage.
+Provide a static fallback.
+Support prefers-reduced-motion.
+Reduce rendering quality on low-powered mobile devices where necessary.
+The public homepage must remain fast.
+==================================================
+5. IMPROVE THE PUBLIC HOMEPAGE CONTENT
+Below the hero, create a complete educational homepage.
+Sections:
+Ta'lim yo'nalishlari.
+Harbiy Akademiya.
+DTM Trening.
+Milliy Sertifikat.
+Samaradorlik.
+O'quv imkoniyatlari.
+Hamjamiyat.
+Shaxsiy o'zlashtirish tizimi.
+Platforma afzalliklari.
+Yakuniy ro'yxatdan o'tish taklifi.
+Footer.
+Each section must have:
+Appropriate educational image.
+Clear title.
+Short description.
+Suitable action button.
+Beautiful card design.
+Use consistent academic visual art direction.
+Avoid unrelated stock imagery.
+Do not invent platform statistics or fake activity.
+==================================================
+6. STRENGTHEN LOGIN AND REGISTRATION
+Completely improve the actual login and registration experience.
+Create a premium, simple and trustworthy authentication screen.
+The page must look like a professional university or educational platform.
+Visual layout
+Use:
+Elegant academic background.
+Attractive split layout or centered form card.
+Beautiful educational visual on one side.
+Clean form on the other side.
+Poppins typography.
+Subtle blue accents.
+Soft card shadows.
+Professional spacing.
+The educational visual can include:
+A realistic Earth detail.
+Academic library.
+Books.
+Modern study environment.
+Educational technology.
+Do not make the login screen look like a gaming interface.
+Registration form
+Use only the authentication fields supported by the existing system.
+If username/password-only authentication is already implemented, preserve it:
+Username.
+Password.
+Confirm password.
+Do not add Google login, Gmail registration, Google OAuth or social login.
+Login form
+Username.
+Password.
+Password visibility toggle.
+Clear validation.
+Loading state.
+Helpful error messages.
+Authentication quality
+Improve:
+Input design.
+Floating labels.
+Focus animations.
+Validation feedback.
+Password visibility.
+Form spacing.
+Button styling.
+Responsive layout.
+Do not store plaintext passwords.
+Do not expose authentication secrets.
+Preserve existing backend authentication behavior.
+==================================================
+7. COMPLETE STUDENT DASHBOARD REDESIGN
+Transform the authenticated experience into a professional educational dashboard.
+Use a clean academic interface inspired by premium university LMS systems.
+Desktop layout:
+LEFT:
+Academic Sidebar.
+TOP:
+Header with search, notifications and profile avatar.
+CENTER:
+Student dashboard and learning information.
+RIGHT:
+Compact upcoming classes calendar where appropriate.
+Student welcome area
+Display a personalized greeting:
+"Xush kelibsiz!"
+Show the student's actual display name.
+Statistics
+Display real:
+Topshirilgan testlar.
+O'rtacha natija.
+Eng yuqori natija.
+O'zlashtirish foizi.
+Kunlik faollik.
+Davomiy o'qish kunlari.
+Use attractive compact cards.
+Learning progress
+Add:
+Subject-specific radial progress.
+Completion percentage.
+Accuracy percentage.
+Weekly activity chart.
+Learning history.
+Continue learning suggestions.
+Do not mix completion and correctness percentages.
+Use actual database data.
+==================================================
+8. SIDEBAR AND HEADER IMPROVEMENT
+Improve the complete navigation system.
+Sidebar sections:
+ASOSIY:
+Bosh sahifa.
+Platforma.
+Samaradorlik.
+TA'LIM:
+Harbiy Akademiya.
+DTM Trening.
+Milliy Sertifikat.
+HAMJAMIYAT:
+Hamjamiyat.
+MENING O'QISHIM:
+Mening profilim.
+O'zlashtirish darajam.
+Test natijalarim.
+O'qish tarixi.
+Saqlangan savollar.
+Yutuqlarim where available.
+Remove:
+Tezkor kirish.
+Do not display:
+Bosh Portal.
+Alpha · Platform Owner.
+Remove all visible application download buttons.
+Preserve internal Owner permissions and administration functionality.
+Mobile sidebar
+Build a smooth slide-in mobile Sidebar.
+Include:
+Hamburger button.
+Dark overlay.
+Smooth opening and closing.
+Outside-click close.
+Escape key support.
+Close after navigation.
+Prevent background scrolling.
+Proper touch controls.
+Account menu
+Use a circular avatar.
+On click display:
+Full name.
+Username.
+Role.
+Profile.
+Profile editing.
+Account settings.
+OWNER dashboard for authorized owners.
+Logout.
+Use the real authenticated user role.
+==================================================
+9. PREMIUM OWNER CONTROL CENTER
+Preserve all existing owner administration functionality.
+Restyle it as a professional educational institution management system.
+Include:
+Overview.
+Users.
+Administrators.
+Permissions.
+Subjects.
+Questions.
+Tests.
+Results.
+Analytics.
+Harbiy Akademiya management.
+DTM management.
+National Certificate management.
+Community moderation.
+Calendar management.
+Website appearance.
+Background images.
+Media library.
+Text and content editor.
+Hero images.
+Settings.
+Security.
+Audit logs.
+Owner must be able to manage the whole platform.
+Enforce actual role authorization server-side.
+Do not expose secret credentials.
+==================================================
+10. IMPROVE ALL VISUAL COMPONENTS
+Completely review and improve:
+UI.
+UX.
+Modal Windows.
+Buttons.
+Checkboxes.
+Cards.
+Header.
+Sidebar.
+Tooltips.
+Inputs.
+Selects.
+Date pickers.
+Progress bars.
+Charts.
+Notifications.
+Empty states.
+Loading states.
+Use:
+Consistent Poppins typography.
+Academic color palette.
+Refined borders.
+Natural shadows.
+Proper spacing.
+Elegant icons.
+Clear active states.
+Comfortable controls.
+Button improvements
+Create:
+Academic primary buttons.
+Secondary buttons.
+Outline buttons.
+Destructive buttons.
+Icon buttons.
+Loading buttons.
+Use smooth hover and press feedback.
+Input improvements
+Support:
+Floating labels.
+Focus transitions.
+Validation states.
+Password visibility.
+Accessible errors.
+Consistent dimensions.
+Make every form comfortable to use.
+==================================================
+11. IMAGE AND DECORATION QUALITY
+The entire platform must use a coherent educational visual style.
+Use:
+University interiors.
+Libraries.
+Educational books.
+Study environments.
+Academic buildings.
+Educational technology.
+Subject-related illustrations.
+Learning analytics visuals.
+Section-specific visual direction:
+HARBIY AKADEMIYA:
+Professional academic and military education imagery.
+DTM TRENING:
+Examination preparation and digital study materials.
+MILLIY SERTIFIKAT:
+Certification and subject preparation visuals.
+SAMARADORLIK:
+Analytics and learning progress.
+HAMJAMIYAT:
+Academic discussion and collaborative learning.
+PROFILE:
+Personal educational identity and achievements.
+Do not use unrelated stock photos.
+Do not use the same image everywhere.
+Create consistent lighting and image composition.
+==================================================
+12. ANIMATION AND MOTION DESIGN
+Use professional educational animations.
+Add:
+Smooth section transitions.
+Elegant page entrance.
+Card hover.
+Progress ring transitions.
+Earth rotation.
+Calendar transitions.
+Modal animations.
+Button feedback.
+Sidebar transitions.
+Form focus feedback.
+Avoid:
+Random movement.
+Excessive particles.
+Aggressive bouncing.
+Flickering.
+Fast planetary rotation.
+Distracting continuous movement.
+Respect reduced-motion preferences.
+==================================================
+13. COMMUNITY AND SMART LEARNING
+Preserve and improve:
+Hamjamiyat.
+QuizView.
+QuizEngine.
+Option-specific explanations.
+Difficulty indicators.
+Daily goals.
+Daily celebration modal.
+Learning streak.
+Learning history.
+Test results.
+The platform should remain a complete learning ecosystem.
+Do not replace real functionality with mockups.
+==================================================
+14. FUNCTIONALITY AND DATA PRESERVATION
+CRITICAL:
+The redesign must not damage or remove:
+Existing users.
+Existing accounts.
+Authentication.
+OWNER role.
+Administrator permissions.
+Educational subjects.
+Questions.
+Test results.
+Learning history.
+Community discussions.
+Calendar data.
+Profile data.
+Existing routes.
+Database connections.
+Background management.
+Content management.
+Do not create fake statistics.
+Do not insert unnecessary demo data.
+Do not create nonfunctional buttons.
+==================================================
+15. PERFORMANCE, SECURITY AND ACCESSIBILITY
+Improve:
+Page loading.
+Image optimization.
+Earth rendering efficiency.
+Database query performance.
+Component rendering.
+Mobile performance.
+Accessibility.
+Keyboard navigation.
+Screen reader support.
+Reduced-motion behavior.
+Keep authentication secure.
+Use server-side authorization.
+Validate all inputs.
+Do not expose secret keys.
+Never store plaintext passwords.
+==================================================
+16. IMPLEMENTATION AND QUALITY AUDIT
+Before making changes, perform a complete application audit.
+Inspect:
+Public homepage.
+Login and registration.
+Header.
+Sidebar.
+Student dashboard.
+Owner Control Center.
+Profile.
+Harbiy Akademiya.
+DTM Trening.
+Milliy Sertifikat.
+Samaradorlik.
+Hamjamiyat.
+QuizView.
+QuizEngine.
+Calendar.
+Analytics.
+Background management.
+Identify:
+Broken layouts.
+Poor visual hierarchy.
+Inconsistent buttons.
+Poor image quality.
+Unnecessary animation.
+Broken navigation.
+Nonfunctional controls.
+Responsiveness problems.
+Performance issues.
+TypeScript errors.
+Then implement improvements in this order:
+PHASE 1:
+Fix existing critical bugs and visual inconsistencies.
+PHASE 2:
+Create the academic design system and Poppins typography.
+PHASE 3:
+Redesign the public homepage.
+PHASE 4:
+Build the larger, realistic 3D Earth visual.
+PHASE 5:
+Improve login and registration.
+PHASE 6:
+Redesign the student dashboard and Sidebar.
+PHASE 7:
+Improve Owner Control Center.
+PHASE 8:
+Upgrade educational modules and their images.
+PHASE 9:
+Improve all UI components, forms, buttons and animations.
+PHASE 10:
+Optimize performance, responsiveness and accessibility.
+PHASE 11:
+Run complete regression testing.
+After each phase:
+List changed files.
+Explain actual modifications.
+Run available checks.
+Fix errors.
+Preserve existing data.
+Report unfinished work.
+Do not perform a massive uncontrolled rewrite.
+==================================================
+17. FINAL ACCEPTANCE REQUIREMENTS
+The project is only complete when:
+The entire application looks like a professional educational platform.
+The public homepage is visually impressive.
+The Earth is substantially larger than before.
+The Earth looks realistically three-dimensional.
+The Earth has natural lighting and atmospheric depth.
+The Earth rotation is slow and elegant.
+The public homepage is responsive.
+Login and registration look premium and professional.
+Existing username/password authentication works.
+The student dashboard is clean and functional.
+The Owner Control Center is complete and consistent.
+All educational sections have relevant imagery.
+All buttons and forms use a consistent design.
+Existing functionality is preserved.
+Existing user data remains intact.
+No fake statistics or fabricated activity are introduced.
+All major routes work.
+Desktop and mobile layouts are tested.
+No critical errors remain.
+FINAL CREATIVE DIRECTION:
+Transform O'quv Platforma into an exceptional educational product.
+The public entrance must be memorable.
+The Earth must be a large, realistic, beautiful visual centerpiece.
+The login experience must feel trustworthy and elegant.
+The student dashboard must be comfortable and informative.
+The owner dashboard must be powerful and professional.
+The entire application must look like one coherent educational ecosystem.
+Do not just provide suggestions.
+Actually inspect, repair, redesign, implement and test the existing application.
+Start with a complete audit and then execute the implementation phases in order.

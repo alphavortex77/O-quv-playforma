@@ -1,0 +1,229 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Student learning profile stored under users/{userId}.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID of the account owner.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Verified account email address.",
+          "minLength": 3,
+          "maxLength": 200
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Display name shown inside the educational portal.",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "targetTrack": {
+          "type": "string",
+          "description": "Target preparation track (Harbiy Akademiya, DTM Trening, or Milliy Sertifikat).",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "role": {
+          "type": "string",
+          "enum": ["OWNER", "ADMIN", "USER"],
+          "description": "Optional client mirror of role; authoritative roles live in admins/{uid} and Express DB."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when profile was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when profile was last updated."
+        }
+      },
+      "required": ["uid", "email", "displayName", "targetTrack", "createdAt", "updatedAt"]
+    },
+    "QuizAttempt": {
+      "title": "QuizAttempt",
+      "description": "Completed quiz/exam attempt record under users/{userId}/attempts/{attemptId}.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "kind": {
+          "type": "string",
+          "enum": ["ticket", "quick", "category", "mistakes", "weapon-ticket", "dtm", "sertifikat", "daily"]
+        },
+        "mode": {
+          "type": "string",
+          "enum": ["instant", "exam"]
+        },
+        "completedAt": {
+          "type": "number"
+        },
+        "elapsedSeconds": {
+          "type": "number"
+        },
+        "score": {
+          "type": "number"
+        },
+        "maxScore": {
+          "type": "number"
+        },
+        "percentage": {
+          "type": "number"
+        },
+        "correct": {
+          "type": "number"
+        },
+        "wrong": {
+          "type": "number"
+        },
+        "blank": {
+          "type": "number"
+        },
+        "ticketNumber": {
+          "type": "number"
+        },
+        "facultyId": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "sertifikatModuleId": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "byCategory": {
+          "type": "object",
+          "description": "Structured per-category score counters map."
+        },
+        "wrongQuestionIds": {
+          "type": "array",
+          "description": "Up to 150 missed question IDs for review."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "uid",
+        "title",
+        "kind",
+        "mode",
+        "completedAt",
+        "elapsedSeconds",
+        "score",
+        "maxScore",
+        "percentage",
+        "correct",
+        "wrong",
+        "blank",
+        "createdAt"
+      ]
+    },
+    "AdminRecord": {
+      "title": "AdminRecord",
+      "description": "Role authorization registry stored under admins/{userId}.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "role": { "type": "string", "enum": ["OWNER", "ADMIN"] },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "role", "updatedAt"]
+    },
+    "PlatformConfigDoc": {
+      "title": "PlatformConfigDoc",
+      "description": "Published or draft platform customization metadata under platformConfig/{configId}.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "version": { "type": "number" },
+        "updatedBy": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "version", "updatedBy", "updatedAt"]
+    },
+    "AuditLogDoc": {
+      "title": "AuditLogDoc",
+      "description": "Immutable administrative audit trail under auditLogs/{logId}.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "actorUid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "action": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "actorUid", "action", "createdAt"]
+    },
+    "ScheduledClass": {
+      "title": "ScheduledClass",
+      "description": "Scheduled upcoming class or training session stored under scheduledClasses/{classId}.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 3, "maxLength": 140 },
+        "subject": { "type": "string", "minLength": 2, "maxLength": 90 },
+        "dateKey": { "type": "string", "minLength": 10, "maxLength": 10 },
+        "startTime": { "type": "string", "minLength": 5, "maxLength": 5 },
+        "durationMinutes": { "type": "number" },
+        "description": { "type": "string", "maxLength": 400 },
+        "targetView": { "type": "string", "minLength": 2, "maxLength": 40 },
+        "published": { "type": "boolean" },
+        "createdBy": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "createdAt": { "type": "number" },
+        "updatedAt": { "type": "number" }
+      },
+      "required": ["id", "title", "subject", "dateKey", "startTime", "durationMinutes", "targetView", "published", "createdBy", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private student profile owned exclusively by userId."
+    },
+    "/users/{userId}/attempts/{attemptId}": {
+      "schema": { "$ref": "#/entities/QuizAttempt" },
+      "description": "Private historical exam & drill attempt records."
+    },
+    "/admins/{userId}": {
+      "schema": { "$ref": "#/entities/AdminRecord" },
+      "description": "Owner-governed administrator privileges lookup."
+    },
+    "/platformConfig/{configId}": {
+      "schema": { "$ref": "#/entities/PlatformConfigDoc" },
+      "description": "Published platform theme, background, and CMS configuration."
+    },
+    "/auditLogs/{logId}": {
+      "schema": { "$ref": "#/entities/AuditLogDoc" },
+      "description": "Append-only security and CMS audit trail."
+    },
+    "/scheduledClasses/{classId}": {
+      "schema": { "$ref": "#/entities/ScheduledClass" },
+      "description": "Upcoming scheduled classes managed by OWNER/ADMIN."
+    }
+  }
+}

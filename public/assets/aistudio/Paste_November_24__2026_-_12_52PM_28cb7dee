@@ -1,0 +1,1182 @@
+Foydalanuvchilarga o'z hisoblarini boshqarish, ilova sozlamalarini o'zgartirish va shaxsiy imtiyozlarni o'rnatish imkonini beruvchi foydalanuvchi boshqaruvi va sozlamalar modulini qo'shing. Bu ilovaning moslashuvchanligini va foydalanuvchi qulayligini oshiradi.
+Mashhur dizayn naqshlarini, masalan, Material Dizayn yoki Fluent Dizaynni qo'llab, ilovaning foydalanuvchi interfeysini modernizatsiya qiling. Zamonaviy ko'rinish va foydalanuvchi tajribasini ta'minlang.
+Implement the core AppSidebar component using a glassmorphism style with Poppins typography, including logic for both expanded and collapsed states, persistent local storage, and responsive mobile drawer functionality.
+dastur ishlamayapdi uni tuzat
+Create a unified constants/theme.ts file that maps the existing CSS variables into typed design tokens for colors, spacing, and border-radii to ensure consistent usage across the entire application.
+O'QUV PLATFORMA — ADVANCED DASHBOARD LAYOUT, UPCOMING CLASSES CALENDAR, MOBILE SIDEBAR AND PREMIUM VISUAL REDESIGN
+ROLE
+Act as a senior frontend engineer, product designer, UI/UX specialist, React and TypeScript architect and visual design director.
+Your mission is to improve my existing O'quv Platforma application.
+I am providing a screenshot of the current Harbiy Akademiya section.
+Analyze the screenshot and existing source code carefully.
+The current platform has a good foundation, but the visual consistency of images, section banners, navigation and overall page composition needs significant improvement.
+I want the application to feel like a premium educational product with a coherent visual identity.
+IMPORTANT:
+Work directly on the existing project. Preserve all working functionality, existing routes, authentication, user data and database information.
+Do not create an unrelated website or rewrite the application unnecessarily.
+Actually implement the improvements in the existing source code.
+==================================================
+ADD A COMPACT UPCOMING CLASSES CALENDAR ON THE RIGHT
+==================================================
+Create a compact and beautiful right-side calendar widget called:
+"Yaqinlashayotgan darslar"
+This should be a useful part of the main platform dashboard.
+Desktop layout
+Create a responsive dashboard layout with:
+Main content area on the left.
+Compact upcoming classes calendar on the right.
+The calendar should occupy approximately 260–320px depending on the available screen width.
+The main content must retain enough space.
+Do not place the calendar over the hero image or overlap existing content.
+Use a balanced layout with a clear separation between the main content and the calendar.
+The calendar should be compact, elegant and easy to scan.
+Calendar appearance
+Include:
+Small calendar heading.
+Current month and year.
+Previous and next month controls.
+Compact weekday labels.
+Calendar date grid.
+Highlight for today's date.
+Highlight for dates containing scheduled classes.
+Clearly selected date.
+Small indicators for scheduled classes.
+Upcoming classes list.
+Use the existing Poppins typography.
+Use refined dark surfaces, subtle RGB accents, elegant borders and readable text.
+Avoid making the calendar excessively large or decorative.
+Upcoming classes list
+Below the calendar, display upcoming scheduled classes.
+Each class item should contain:
+Class or lesson title.
+Subject.
+Date.
+Start time.
+Optional duration.
+Optional lesson description.
+Status.
+When the user selects a date, update the displayed classes for that date.
+When the user clicks a class, open its relevant section or lesson page if available.
+Calendar functionality
+Implement:
+Month navigation.
+Date selection.
+Today's date indication.
+Scheduled class indicators.
+Upcoming class list.
+Empty states.
+Loading states.
+Proper date formatting in Uzbek.
+Correct timezone handling using Asia/Tashkent where applicable.
+Calendar data
+Use actual lesson schedule data from the existing database or scheduling system.
+Do not invent classes, dates or times.
+If no classes are scheduled, show a beautiful empty state:
+"Hozircha rejalashtirilgan darslar yo'q."
+Allow authorized administrators or the owner to manage the schedule.
+The owner should be able to:
+Add a class.
+Edit a class.
+Delete a class.
+Set date and time.
+Assign a subject.
+Add a description.
+Set class duration.
+Publish or unpublish a scheduled class.
+Respect existing permissions.
+Do not create fake schedule entries.
+Responsive behavior
+On tablets:
+Reduce the calendar width.
+Maintain readability.
+Adjust the main content layout.
+On mobile:
+Do not force the calendar into a narrow right column.
+Display it below the main content or as a compact collapsible widget.
+Keep date selection touch-friendly.
+The calendar must never cause horizontal scrolling.
+==================================================
+2. IMPROVE THE MOBILE SIDEBAR
+Create a professional mobile navigation sidebar.
+On mobile devices, the user should be able to open the navigation by clicking a hamburger menu button.
+The sidebar must slide in smoothly from the left side.
+Mobile sidebar design
+Use:
+Premium dark background.
+Poppins typography.
+Refined RGB accent colors.
+Beautiful navigation icons.
+Rounded navigation elements.
+Clear active-page indication.
+Elegant section headings.
+Subtle glass effects.
+Smooth transitions.
+The Sidebar should feel like an integrated part of the application.
+Mobile sidebar content
+Organize navigation into logical groups:
+ASOSIY:
+Bosh sahifa.
+Platforma.
+Samaradorlik.
+TA'LIM:
+Harbiy Akademiya.
+DTM Trening.
+Milliy Sertifikat.
+MENING O'QISHIM:
+Mening profilim.
+O'zlashtirish darajam.
+Test natijalarim.
+O'qish tarixi.
+Saqlangan savollar.
+SOZLAMALAR:
+Hisob sozlamalari.
+Mavzu va ranglar.
+Yordam.
+ACCOUNT:
+User avatar.
+Username.
+Profile link.
+Logout.
+Show only routes and features that actually exist.
+Do not create nonfunctional links.
+Mobile interaction requirements
+Implement:
+Hamburger menu.
+Smooth slide-in animation.
+Dark translucent backdrop.
+Close button.
+Close when backdrop is clicked.
+Close when a navigation item is selected.
+Close with the Escape key.
+Prevent background scrolling while open.
+Correct focus management.
+Accessible keyboard navigation.
+Touch-friendly navigation targets.
+Prevent the sidebar from covering the entire interface unnecessarily.
+Use appropriate z-index values.
+Desktop sidebar
+Maintain a professional desktop sidebar too.
+Support:
+Expanded mode.
+Collapsed mode.
+Icon-only mode.
+Tooltips.
+Active navigation.
+Smooth expand and collapse.
+Remember the user's sidebar preference where appropriate.
+==================================================
+3. COMPLETELY IMPROVE THE IMAGES AND VISUAL STYLE
+THIS IS A HIGH PRIORITY.
+The current section images look inconsistent and do not fit the overall application style.
+I want all images to look like they belong to one carefully designed product.
+Do not simply replace one random image with another random stock image.
+Create a unified art direction for the entire platform.
+New image style
+Use a consistent visual identity:
+Premium dark academic atmosphere.
+Cinematic lighting.
+Deep navy and blue tones.
+Subtle cyan and purple accents.
+Sophisticated shadows.
+Clean composition.
+Professional educational visuals.
+Carefully controlled contrast.
+High-quality imagery.
+Images should complement the existing dark cosmic interface.
+They must not look like unrelated stock photos placed inside cards.
+Section-specific image direction
+HARBIY AKADEMIYA:
+Use academic and military education imagery such as:
+Professional study environment.
+Academic architecture.
+Books and official educational materials.
+Examination preparation.
+Professional learning environment.
+DTM TRENING:
+Use:
+Modern computer-based examination environment.
+Study desk.
+Test papers.
+Educational materials.
+Digital learning environment.
+MILLIY SERTIFIKAT:
+Use:
+Subject-related books.
+Certification documents.
+Examination materials.
+Academic study environment.
+SAMARADORLIK:
+Use:
+Learning analytics.
+Study planning.
+Academic progress visualization.
+Elegant data visualization elements.
+ASOSIY PLATFORMA:
+Use:
+Modern study workspace.
+Educational technology.
+Books.
+Digital learning environment.
+PROFILE:
+Use:
+Personalized educational identity.
+Achievement-inspired decorative elements.
+Elegant abstract learning visuals.
+Every section must have its own relevant image.
+Do not use the same image everywhere.
+Image quality rules
+Use appropriate image resolution.
+Preserve correct aspect ratios.
+Use consistent image composition.
+Apply object-fit: cover only where appropriate.
+Configure object-position individually.
+Avoid excessive cropping.
+Avoid blurry images.
+Avoid distorted images.
+Avoid unrelated objects.
+Avoid mismatched lighting.
+Avoid artificial-looking collages.
+Do not place random text inside images.
+Prefer original illustrations or carefully selected licensed assets.
+If suitable images are unavailable, create elegant CSS or SVG decorative illustrations that match the application.
+Image integration
+Integrate every image naturally into the existing SectionHero component.
+Use:
+Soft gradient overlay.
+Carefully controlled dark overlay.
+Rounded image frames.
+Subtle border lighting.
+Premium shadows.
+Consistent spacing.
+The image must blend into the surrounding component.
+The text must remain readable.
+Owner image controls
+Where the existing management system supports it, allow the owner to:
+Upload section images.
+Replace images.
+Select existing images.
+Change image positioning.
+Preview images.
+Configure overlay intensity.
+Set image display.
+Publish changes.
+Do not create a duplicate media management system if one already exists.
+==================================================
+4. IMPROVE THE SECTIONHERO LAYOUT
+Improve the existing reusable SectionHero component.
+The component must support:
+Section badge.
+Heading.
+Description.
+Statistics.
+Primary action.
+Secondary actions.
+Section-specific image.
+Image caption.
+Image overlay.
+Decorative frame.
+Image positioning.
+Desktop and mobile layouts.
+Make the component visually balanced.
+The left text area and right image area must feel like a unified composition.
+Avoid extremely dark images where details are invisible.
+Avoid excessive image brightness that competes with the headline.
+On mobile:
+Show text first.
+Show buttons clearly.
+Put the image below the text.
+Maintain suitable spacing.
+Use compact variants when necessary.
+==================================================
+5. IMPROVE THE HARBIY AKADEMIYA SECTION
+The current Harbiy Akademiya banner needs further refinement.
+Improve:
+Headline.
+Description.
+Statistics.
+Primary action button.
+Secondary buttons.
+Image composition.
+Image crop.
+Decorative borders.
+Internal spacing.
+Background depth.
+Use relevant educational imagery.
+Keep the existing functionality.
+Make the section look professional and academically appropriate.
+==================================================
+6. TYPOGRAPHY — POPPINS
+Use Poppins as the consistent primary typeface throughout the platform.
+Apply it to:
+Header.
+Sidebar.
+Calendar.
+Buttons.
+Cards.
+Page titles.
+Section banners.
+Profile.
+Forms.
+Dashboard.
+Notifications.
+Use suitable weights:
+400 regular.
+500 medium.
+600 semibold.
+700 bold.
+Use comfortable line heights and responsive sizes.
+Avoid overly bold text everywhere.
+Load only necessary font weights efficiently.
+Use suitable fallback fonts.
+==================================================
+7. BUTTONS AND DECORATIVE DESIGN
+Improve all buttons.
+Create a consistent button system with:
+Primary gradient buttons.
+Secondary glass buttons.
+Outline buttons.
+Icon buttons.
+Navigation controls.
+Calendar controls.
+Download buttons.
+Profile controls.
+Use:
+Correct dimensions.
+Consistent padding.
+Clear typography.
+Refined borders.
+Subtle RGB accents.
+Smooth hover.
+Natural click feedback.
+Visible keyboard focus.
+Improve card decorations with:
+Soft shadows.
+Layered dark surfaces.
+Subtle gradients.
+Refined borders.
+Small luminous accents.
+Consistent radiuses.
+Do not make every component glow continuously.
+==================================================
+8. ANIMATIONS
+Use animations that match an educational platform.
+Add:
+Smooth sidebar transitions.
+Calendar month transitions.
+Date selection feedback.
+Elegant card hover effects.
+Subtle background movement.
+Section entrance animations.
+Smooth image transitions.
+Button hover and click feedback.
+Avoid:
+Random bouncing.
+Excessive spinning.
+Flickering.
+Shaking.
+Flashing.
+Unnecessary continuous movement.
+Keep interactions natural, subtle and professional.
+Respect prefers-reduced-motion.
+==================================================
+9. GLOBAL PAGE LAYOUT
+Create a consistent application layout:
+Header at the top.
+Desktop Sidebar on the left.
+Main content in the center.
+Compact upcoming classes calendar on the right where appropriate.
+The central content must remain the main visual focus.
+Use a balanced grid.
+Do not squeeze the main hero banner.
+The calendar must be a supporting element, not the dominant element.
+Only display the right-side calendar on pages where it improves the user experience.
+Do not force it onto every individual test or question page.
+==================================================
+10. PERFORMANCE AND RESPONSIVENESS
+Optimize for:
+Desktop.
+Laptop.
+Tablet.
+Mobile.
+Requirements:
+Lazy-load noncritical images.
+Optimize image sizes.
+Prevent layout shifts.
+Minimize expensive visual filters.
+Use efficient animations.
+Avoid unnecessary re-renders.
+Prevent horizontal overflow.
+Keep calendar interactions responsive.
+Clean up event listeners.
+Avoid unnecessary dependencies.
+==================================================
+11. PRESERVE EXISTING FUNCTIONALITY
+Do not break:
+Authentication.
+Account menu.
+Owner permissions.
+Sidebar routes.
+SectionHero.
+Harbiy Akademiya.
+DTM Trening.
+Milliy Sertifikat.
+Samaradorlik.
+Profile editing.
+Learning progress.
+Radial progress.
+D3.js charts.
+Question system.
+Test results.
+HTML export.
+Background management.
+Theme switching.
+Do not delete database records.
+Do not insert fake classes, schedules, images or statistics.
+Do not create nonfunctional buttons.
+==================================================
+12. IMPLEMENTATION ORDER
+Work directly in the existing project.
+PHASE 1:
+Inspect the current layout, SectionHero, Header and Sidebar components.
+PHASE 2:
+Create the responsive global layout with desktop Sidebar and main content area.
+PHASE 3:
+Implement the mobile slide-in Sidebar.
+PHASE 4:
+Add the compact right-side Upcoming Classes calendar.
+PHASE 5:
+Connect the calendar to real scheduling data and owner management where available.
+PHASE 6:
+Redesign section-specific images and illustrations.
+PHASE 7:
+Improve the SectionHero layouts and image integration.
+PHASE 8:
+Refine Poppins typography, buttons, decorations and animations.
+PHASE 9:
+Optimize desktop, tablet and mobile behavior.
+PHASE 10:
+Run tests and fix all visual and functional problems.
+After each phase:
+List modified files.
+Explain what changed.
+Test the relevant functionality.
+Preserve existing application data.
+Identify unfinished work.
+Do not perform an uncontrolled rewrite.
+==================================================
+FINAL ACCEPTANCE CRITERIA
+The completed platform must include:
+A compact Upcoming Classes calendar on the right side of the main dashboard.
+Functional month navigation and date selection.
+Upcoming class information based on real schedule data.
+A professional responsive mobile Sidebar.
+Desktop Sidebar expanded and collapsed modes.
+Consistent Poppins typography.
+Section-specific relevant images.
+Improved image composition and visual quality.
+Premium SectionHero integration.
+Professional button and card design.
+Natural and smooth animations.
+A balanced desktop layout.
+A polished mobile experience.
+No broken routes or existing features.
+FINAL CREATIVE DIRECTION:
+Make the O'quv Platforma look like a premium, carefully designed educational software product.
+The calendar should be compact and useful.
+The mobile Sidebar should be smooth, elegant and easy to navigate.
+Images must feel like they belong to one coherent visual identity.
+Every section should look professionally designed.
+Do not just explain the design.
+Actually implement it in the existing project.
+Begin by inspecting the existing application, then implement the improvements in order.
+O'QUV PLATFORMA — ULTIMATE COMPLETE REDESIGN, PREMIUM INPUT SYSTEM, ADVANCED UX AND FULL APPLICATION DEVELOPMENT
+ROLE AND MISSION
+Act as a world-class creative director, senior full-stack engineer, React and TypeScript architect, UI/UX designer, animation specialist and software product designer.
+Your mission is to comprehensively improve my existing O'quv Platforma application.
+Do not limit your work to a few visual changes.
+Inspect the entire application, identify weak areas, improve existing components, introduce useful functionality and transform the project into a polished, premium, professional educational platform.
+I want the highest possible quality in:
+Visual design.
+Typography.
+Inputs and forms.
+Buttons.
+Navigation.
+Sidebar.
+Cards.
+Dashboard.
+Profile editing.
+Educational sections.
+Animations.
+Decorative elements.
+Learning analytics.
+Background management.
+Mobile usability.
+Performance.
+Accessibility.
+Security.
+IMPORTANT:
+Work directly on the existing project. Preserve existing functionality, database records, authentication and working routes. Do not rebuild everything from scratch unnecessarily.
+Actually implement the improvements. Do not only provide suggestions or mockups.
+==================================================
+PREMIUM DESIGN SYSTEM
+==================================================
+Create a complete, unified design system for the entire application.
+Design direction:
+Premium educational SaaS platform.
+Apple-inspired simplicity.
+Modern dark interface.
+Elegant RGB accents.
+Deep navy backgrounds.
+Controlled cyan, blue, purple and magenta highlights.
+Premium glass surfaces.
+Soft shadows.
+Beautiful borders.
+Consistent rounded corners.
+Sophisticated gradients.
+Refined decorative elements.
+The platform must look luxurious, modern and comfortable to use.
+Do not make it visually chaotic.
+Every page should feel like part of one carefully designed product.
+==================================================
+2. POPPINS TYPOGRAPHY
+Use Poppins as the primary typeface throughout the application.
+Apply it to:
+Headings.
+Body text.
+Sidebar.
+Header.
+Buttons.
+Input fields.
+Form labels.
+Dropdowns.
+Tables.
+Statistics.
+Notifications.
+Dialogs.
+Calendar.
+Profile.
+All administrative pages.
+Use appropriate font weights:
+400 Regular.
+500 Medium.
+600 SemiBold.
+700 Bold.
+800 ExtraBold only for selected important headlines.
+Create responsive typography tokens.
+Improve line height, letter spacing, text hierarchy and readability.
+Load only necessary font weights efficiently.
+Use suitable fallback fonts.
+==================================================
+3. PREMIUM INPUT SYSTEM — HIGHEST PRIORITY
+Create a unified, reusable premium input system for the entire application.
+This is a major priority.
+The existing input fields must be upgraded to look like professionally designed premium software interfaces.
+Build reusable components for:
+Text input.
+Username input.
+Password input.
+Search input.
+Email input only where the existing backend genuinely requires it.
+Number input.
+Textarea.
+Select.
+Multiselect where needed.
+Date picker.
+Time picker.
+File upload.
+Image upload.
+Checkbox.
+Radio buttons.
+Switches.
+Range controls.
+Do not add email or Google authentication to registration if the existing project uses username and password only.
+3.1 Floating labels
+Implement elegant floating labels.
+Behavior:
+When the input is empty and unfocused, the label appears inside the input.
+When the input receives focus, the label smoothly moves upward.
+When the input contains a value, the label stays in its floating position.
+The label must never overlap the entered text.
+The transition should be smooth and natural.
+Use CSS transitions or the project's existing animation system.
+Avoid unnecessary JavaScript for simple floating-label behavior.
+3.2 Focus animations
+When an input is focused:
+Border transitions to the active accent color.
+A soft glow appears.
+Label changes color.
+Input background becomes slightly emphasized.
+Optional leading icon receives subtle accent lighting.
+Use smooth and controlled transitions.
+Do not make inputs flash or pulse continuously.
+3.3 Validation animations
+Create clear validation states:
+SUCCESS:
+Subtle green accent.
+Small success indicator.
+Clear success message.
+ERROR:
+Red or coral accent.
+Clear validation message.
+Small and subtle feedback animation.
+Do not shake the entire form aggressively.
+WARNING:
+Amber accent.
+Helpful explanatory text.
+NEUTRAL:
+Standard input state.
+Validation must be understandable and accessible.
+Do not rely on color alone to communicate errors.
+3.4 Validation timing
+Validate appropriately:
+Basic required-field checks on submit or blur.
+More detailed feedback while typing only where useful.
+Avoid showing error messages immediately before the user has interacted with a field.
+Clear outdated errors when the user corrects their input.
+Preserve form values when validation fails.
+Never falsely show a success state before data has actually been saved.
+3.5 Password input
+Create a premium password field.
+Include:
+Show/hide password button.
+Secure password input behavior.
+Clear error feedback.
+Optional password strength indicator where relevant.
+Confirmation matching feedback.
+Loading state when submitted.
+Do not reveal or log passwords.
+Never store plaintext passwords.
+3.6 Input dimensions and appearance
+Create consistent input sizes:
+Small.
+Medium.
+Large.
+Each input should have:
+Appropriate height.
+Clear internal padding.
+Comfortable text size.
+Consistent radius.
+Beautiful border.
+Carefully designed background.
+Proper icon alignment.
+Readable placeholder.
+Visible focus state.
+Do not make input fields excessively tall or tiny.
+3.7 Input icons
+Add icons only when useful.
+Examples:
+User icon for username.
+Lock icon for password.
+Search icon for search.
+Calendar icon for dates.
+Clock icon for time.
+Image icon for image upload.
+Use consistent icon sizes and spacing.
+Icons must not interfere with typing or clicking.
+3.8 Premium textarea
+Improve textareas with:
+Floating label.
+Resizable behavior where appropriate.
+Character counter when useful.
+Focus animation.
+Validation message.
+Clear disabled state.
+3.9 Premium select and dropdowns
+Redesign select controls.
+Include:
+Modern dropdown surface.
+Smooth opening and closing.
+Active option highlight.
+Searchable options when appropriate.
+Keyboard navigation.
+Selected option indication.
+Empty state.
+Clear selection when supported.
+3.10 Premium upload controls
+Create attractive file and image upload interfaces.
+Include:
+Drag-and-drop where useful.
+Click-to-select.
+Image preview.
+File name.
+File size.
+Upload progress when available.
+Remove or replace action.
+File validation feedback.
+Validate file type and size.
+Never execute uploaded files.
+3.11 Where the premium input system must be used
+Apply the same input design to:
+Login.
+Registration.
+Profile editing.
+Account settings.
+Password change.
+Search.
+Test search.
+Question management.
+Owner dashboard forms.
+Category management.
+Subject management.
+Background management.
+Image library.
+Content management.
+Calendar event creation.
+Test creation.
+Question editing.
+HTML export settings.
+All other existing forms.
+Do not leave old inconsistent input designs.
+==================================================
+4. FORM EXPERIENCE AND UX
+Create a consistent form experience.
+Include:
+Clear labels.
+Helpful descriptions.
+Required-field indicators.
+Validation messages.
+Loading indicators.
+Submit feedback.
+Success notifications.
+Error notifications.
+Disabled states.
+Unsaved changes warnings.
+Use logical field grouping.
+Avoid unnecessarily long forms.
+For complex forms, divide them into clearly named sections.
+Keep the user informed about what is happening.
+Prevent accidental duplicate submissions.
+Preserve entered values when a request fails.
+Do not claim that a form was saved until the backend confirms success.
+==================================================
+5. GLOBAL SIDEBAR
+Improve the entire global Sidebar.
+Desktop:
+Fixed or sticky left navigation.
+Expanded mode.
+Collapsed icon-only mode.
+Tooltips.
+Smooth transitions.
+Active page highlight.
+Mobile:
+Slide-in drawer from the left.
+Hamburger button.
+Dark overlay.
+Close button.
+Outside-click close.
+Escape key support.
+Close after navigation.
+Prevent background scrolling while open.
+Navigation groups:
+ASOSIY:
+Bosh sahifa.
+Platforma.
+Samaradorlik.
+TA'LIM:
+Harbiy Akademiya.
+DTM Trening.
+Milliy Sertifikat.
+MENING O'QISHIM:
+Mening profilim.
+O'zlashtirish darajam.
+Test natijalarim.
+O'qish tarixi.
+Saqlangan savollar.
+SOZLAMALAR:
+Account settings.
+Theme settings.
+Help.
+Only display routes and functions that actually exist.
+Remember the user's Sidebar preference.
+==================================================
+6. GLOBAL HEADER AND ACCOUNT MENU
+Keep the header elegant and compact.
+Use a circular user avatar as the account entry point.
+The dropdown should include:
+Full name.
+Username.
+Role badge.
+Profile.
+Profile editing.
+Account settings.
+Security.
+Notifications.
+OWNER dashboard for authorized owners.
+Logout.
+Do not display separate username and logout buttons.
+When logged out, show login and registration controls.
+Use the actual authentication and role system.
+==================================================
+7. SECTIONHERO COMPONENT
+Improve and standardize the reusable SectionHero component.
+Support:
+Section badge.
+Headline.
+Description.
+Real statistics.
+Primary action.
+Secondary actions.
+Section-specific image.
+Image caption.
+Background overlay.
+Decorative frame.
+Image positioning.
+Compact layout.
+Use it in:
+Asosiy Platforma.
+Samaradorlik.
+Harbiy Akademiya.
+DTM Trening.
+Milliy Sertifikat.
+Each section must have its own relevant visual.
+Images must belong to one coherent visual identity.
+Avoid random and unrelated stock images.
+==================================================
+8. PREMIUM BUTTON SYSTEM
+Redesign every button.
+Create:
+Primary gradient.
+Secondary glass.
+Outline.
+Icon.
+Destructive.
+Success.
+Warning.
+Loading.
+Disabled.
+Use consistent dimensions, Poppins typography, clear icons and refined RGB accents.
+Include:
+Hover feedback.
+Press feedback.
+Focus states.
+Loading states.
+Smooth transitions.
+Keep animations elegant and controlled.
+Every button must perform a real action.
+==================================================
+9. COMPLETE CARD AND DECORATION UPGRADE
+Improve all cards, panels and decorative elements.
+Include:
+Premium card surfaces.
+Layered backgrounds.
+Subtle gradients.
+Elegant borders.
+Soft shadows.
+Controlled RGB highlights.
+Consistent rounded corners.
+Clear internal spacing.
+Refined icons.
+Elegant section labels.
+Apply consistently throughout the platform.
+Do not overuse glow effects.
+==================================================
+10. COSMIC BACKGROUND AND RGB EFFECTS
+Preserve and enhance the existing cosmic background.
+Improve:
+Starfield.
+Nebula lighting.
+Deep-space gradients.
+Cyan and purple accents.
+Soft particles.
+Subtle digital elements.
+Background transitions.
+Parallax where appropriate.
+Ensure text remains readable.
+Allow users to use reduced-motion mode.
+Optimize for mobile and lower-powered devices.
+==================================================
+11. UPCOMING CLASSES CALENDAR
+Retain and improve the compact right-side calendar.
+Title:
+"Yaqinlashayotgan darslar"
+Features:
+Month navigation.
+Date selection.
+Today's date highlight.
+Scheduled date indicators.
+Upcoming classes list.
+Lesson name.
+Subject.
+Date.
+Time.
+Duration.
+Relevant lesson link.
+Use real scheduling data.
+Allow authorized staff to manage lessons through the dashboard.
+Do not invent schedules.
+On mobile, position the calendar below the primary content or inside a collapsible panel.
+==================================================
+12. PROFILE AND PERSONAL LEARNING DASHBOARD
+Improve the user profile.
+Include:
+Avatar.
+Full name.
+Nickname.
+Profile banner.
+Short biography.
+Profile editing.
+Account settings.
+Subject progress.
+Radial progress.
+Test history.
+Learning activity.
+Achievements where implemented.
+Use the premium input system for all profile editing.
+Make profile editing simple.
+Use real user data.
+==================================================
+13. EDUCATIONAL MODULES
+Improve:
+Harbiy Akademiya.
+DTM Trening.
+Milliy Sertifikat.
+Samaradorlik.
+Improve:
+Section banners.
+Subject cards.
+Topic cards.
+Question interfaces.
+Test answer options.
+Result pages.
+Progress indicators.
+Explanations.
+Empty states.
+Loading states.
+Retain existing questions and educational content.
+Do not create fake test results or statistics.
+==================================================
+14. ADVANCED OWNER CONTROL CENTER
+Improve the existing owner dashboard.
+Create a professional administrative control center.
+Sections:
+Umumiy ko'rinish.
+Foydalanuvchilar.
+Administratorlar.
+Ruxsatlar.
+Fanlar.
+Savollar bazasi.
+Testlar.
+Natijalar.
+Analitika.
+Sayt dizayni.
+RGB ranglar.
+Fon rasmlari.
+Rasmlar kutubxonasi.
+Hero bannerlar.
+Matnlar va kontent.
+Menyu boshqaruvi.
+Kalendardagi darslar.
+HTML eksport.
+Xavfsizlik.
+Audit jurnali.
+Admin form improvements
+Use the new premium input system everywhere.
+The owner must be able to:
+Add and edit subjects.
+Manage questions.
+Edit text content.
+Upload images.
+Manage schedules.
+Customize themes.
+Manage backgrounds.
+Manage section images.
+Configure existing modules.
+View real analytics.
+Export the latest application build.
+Respect existing role permissions.
+==================================================
+15. ADVANCED BACKGROUND MANAGEMENT
+Allow the owner to manage:
+Background images.
+Per-section backgrounds.
+Image slideshow.
+Rotation interval.
+Transition type.
+Image positioning.
+Dark overlay.
+Brightness.
+Contrast.
+Opacity.
+RGB accents.
+Include:
+Media library.
+Upload.
+Preview.
+Replace.
+Delete.
+Save.
+Publish.
+Do not expose private storage credentials.
+==================================================
+16. CONTENT EDITOR
+Allow authorized owners to edit website content through the dashboard.
+Editable content:
+Headlines.
+Descriptions.
+Section titles.
+Buttons.
+Navigation labels.
+Footer content.
+Announcements.
+Educational information.
+Empty-state messages.
+Include:
+Search.
+Editing.
+Live preview.
+Drafts.
+Publish.
+Version history.
+Restore.
+Use structured and safe content rendering.
+Never execute arbitrary code from the content editor.
+==================================================
+17. ANIMATIONS AND MICRO-INTERACTIONS
+Create a coherent animation system.
+Include:
+Floating labels.
+Input focus transitions.
+Validation feedback.
+Button interactions.
+Sidebar transitions.
+Dropdown animations.
+Card hover effects.
+Smooth page transitions.
+Calendar transitions.
+Progress ring animations.
+Modal transitions.
+Loading skeletons.
+Success notifications.
+Motion should feel natural and professional.
+Avoid:
+Random movement.
+Flickering.
+Excessive spinning.
+Shaking.
+Aggressive bouncing.
+Constant distracting animation.
+Respect prefers-reduced-motion.
+==================================================
+18. RESPONSIVENESS
+Optimize the entire platform for:
+Large desktop.
+Desktop.
+Laptop.
+Tablet.
+Mobile.
+Test every major form.
+Ensure:
+Inputs fit the screen.
+Labels do not overlap.
+Buttons are easy to tap.
+Dropdowns are not clipped.
+Sidebar works on mobile.
+Calendar adapts correctly.
+Cards resize properly.
+No horizontal overflow exists.
+==================================================
+19. SECURITY AND DATA INTEGRITY
+Preserve existing authentication and database architecture.
+Implement:
+Server-side authorization.
+Secure form validation.
+Safe content rendering.
+Secure uploads.
+File type restrictions.
+Rate limiting where appropriate.
+Protected user data.
+Correct role permissions.
+Secure session handling.
+Audit logging.
+Never store plaintext passwords.
+Never expose secret keys.
+Never trust frontend-only permissions.
+Do not delete existing data.
+==================================================
+20. PERFORMANCE
+Improve:
+Initial loading speed.
+Font loading.
+Image loading.
+Form responsiveness.
+Component rendering.
+Database queries.
+Animation performance.
+Mobile performance.
+Avoid unnecessary dependencies.
+Reuse existing project dependencies when possible.
+Use lazy loading appropriately.
+Prevent layout shifts.
+Clean up event listeners.
+==================================================
+21. IMPLEMENTATION PLAN
+Do not make uncontrolled changes.
+Inspect the entire existing project first.
+Then implement in this priority order:
+PHASE 1:
+Audit the existing project and identify unfinished or weak UI components.
+PHASE 2:
+Implement Poppins typography and global design tokens.
+PHASE 3:
+Create the premium input component system.
+PHASE 4:
+Upgrade all forms, login, registration and profile editing.
+PHASE 5:
+Improve validation, floating labels and form animations.
+PHASE 6:
+Improve global Sidebar and Header.
+PHASE 7:
+Redesign all buttons, cards and decorative components.
+PHASE 8:
+Improve SectionHero and educational modules.
+PHASE 9:
+Improve the owner dashboard and all administrative forms.
+PHASE 10:
+Improve calendar, background management and content editing.
+PHASE 11:
+Optimize responsive layouts, performance and accessibility.
+PHASE 12:
+Run complete application tests and fix regressions.
+After each phase:
+Explain what was implemented.
+List files changed.
+Run appropriate tests.
+Fix errors.
+Preserve working features.
+Identify unfinished functionality.
+Do not rewrite the project unnecessarily.
+==================================================
+22. FINAL ACCEPTANCE CHECKLIST
+The application must have:
+Poppins typography throughout.
+Premium floating-label inputs.
+Elegant focus animations.
+Clear validation feedback.
+Professional password fields.
+Premium file and image upload controls.
+Consistent forms across all sections.
+Responsive desktop and mobile Sidebar.
+Premium buttons and cards.
+Improved SectionHero components.
+Consistent decorative design.
+Refined cosmic RGB atmosphere.
+Improved profile editor.
+Improved OWNER control center.
+Functional upcoming classes calendar.
+Proper responsive behavior.
+Secure form and role handling.
+Preserved existing educational functionality.
+No fake data.
+No broken controls.
+FINAL INSTRUCTION:
+I want the complete O'quv Platforma application to feel like a high-end professionally developed educational product.
+Use beautiful Poppins typography.
+Make every input elegant and comfortable to use.
+Make forms intuitive and informative.
+Strengthen the entire visual identity.
+Improve every weak component you discover.
+Add useful functionality where it genuinely improves the product.
+Do not add complexity just for decoration.
+Do not only explain what should be done.
+Actually inspect, modify, implement, test and improve the existing application.
+Begin immediately with PHASE 1 and continue through the implementation phases in order.
